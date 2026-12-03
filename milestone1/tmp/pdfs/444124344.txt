@@ -1,0 +1,131 @@
+
+--- PAGE 1 ---
+M1 report                                                      Graded
+
+
+Group
+Po-Chun Wu
+Chiung-Chen Tsai
+Jeremy Kovacs
+ View or edit group
+
+Total Points
+83 / 100 pts
+
+Question 1
+Abstract                                                                        8 / 10 pts
+
+ + 10 pts Excellent (9–10 pts)
+                 • Concise (≤75 words) and complete summary of goal, method, and findings
+                 • Strong clarity and no redundancy
+                 • Directly reflects the paper’s content
+
+              Scoring: this item awards 10 points; use a submission-specific adjustment to select 9 within this band.
+              Select only one performance level.
+
+ − 2 pts 8/10. Covers the main goal and the GNN approach. -2: Mentions only one of the three goals. Results are
+          vague ("metrics such as average path length", "power-law").
+
+
+Question 2
+Introduction                                                                   13 / 15 pts
+
+ + 15 pts Excellent (13–15 pts)
+                 • Clear motivation and real-world relevance
+                 • Logical flow toward objectives
+                 • Clearly framed problem and scope
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 2 pts 13/15. Three clear objectives with practical relevance (helping operators choose new lines). -2: Motivation is
+             generic, with uncited claims ("Europe is the pioneer", "the best example"). Objective (iii), redrawing country
+            borders, is not motivated.
+
+
+Question 3
+Prior Work                                                                     15 / 20 pts
+
+ + 20 pts Excellent (18–20 pts)
+                 • ≥ required citations; integrated synthesis (not a list)
+                 • Explains relationship to prior work
+                 • Proper IEEE format used consistently
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 5 pts 15/20. Enough relevant citations overall, including the GNN, link-prediction and efficiency papers ([41]-[47])
+           used in Approach. -5: The Prior Work section itself discusses only two sources, briefly. [1] has no venue, and
+               [2] is a company blog post. There is no robustness literature for RQ1. [1] and [2] are not in IEEE format.
+
+--- PAGE 2 ---
+Question 4
+Approach                                                                      27 / 30 pts
+
+ + 30 pts Excellent (27–30 pts)
+                 • Defines dataset and network (nodes/edges/weights)
+                 • States assumptions & research questions
+                 • Explains methods with reasoning and small example
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 3 pts 27/30. Strong network construction (Adjacent vs. Direct Connections, Table I, Fig. 1, Paris-Lyon example). The
+        GNN has a leakage-aware split, baselines and metrics. -3: RQ3 has no method: no algorithm is named, and
+            there is no plan to enforce geographic continuity. The text does not explain how the GNN link scores feed the
+         RQ2 robustness goal.
+
+
+Question 5
+Preliminary Results                                                              16 / 20 pts
+
+ + 20 pts Excellent (18–20 pts)
+                 • Shows interpretable visuals/tables
+                 • Connects results to questions
+                 • Describes next steps & clear division of labor
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 4 pts 16/20. Large graphs (about 30k stations from 36 feeds) are built and summarized. The approximations are
+            explained, there is basic interpretation, and contributions are listed. -4: Results are only descriptive and do
+           not yet address any of the three RQs. The "power-law" claim is not supported, since the Fig. 4 CCDF clearly
+            curves down. Next steps are generic ("we will finish the analysis").
+
+
+Question 6
+Writing Style                                                                     4 / 5 pts
+
+ + 5 pts Excellent (5 pts)
+                • IEEE format, ≤4 pages
+                • Fluent writing, proper grammar
+                • Clean layout and correct citations
+
+             Select only one performance level. The item awards the band maximum; use a submission-specific
+           adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+            deduction.
+
+           General TA notes: Strong reports: 88–95 points overall. Minor IEEE/citation errors: −1 to −2 points. Unclear
+             visuals or overlength (>4 pages): −2 to −3 points. Comment each section briefly for consistency and
+              specifically explain the problem when deducting points.
+
+ − 1 pt 4/5. IEEE format, 4 pages, readable. -1: Citation format is inconsistent. [1] and [2] use APA, and dataset
+           references lack years or URLs. Table II abbreviations ("Dir lcc", "Mer lcc") are not defined.
+
+--- PAGE 3 ---
+No questions assigned to the following page.
+
+--- PAGE 4 ---
+No questions assigned to the following page.
+
+--- PAGE 5 ---
+No questions assigned to the following page.
+
+--- PAGE 6 ---
+No questions assigned to the following page.
+
+--- PAGE 7 ---

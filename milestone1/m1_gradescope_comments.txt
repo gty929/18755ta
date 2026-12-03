@@ -1,0 +1,166 @@
+M1 REPORT: GRADESCOPE SECTION COMMENTS
+
+These comments cover the six previously ungraded submissions reviewed in this
+conversation. They are organized by Gradescope question, with submissions in the
+same order under every question. The revised Approach and Preliminary Results
+scores emphasize whether the methods suit the research questions and whether the
+evidence supports meaningful progress at M1. Minor implementation omissions and
+additional validation that can reasonably wait until later milestones are not
+treated as automatic deductions.
+
+SCORE SUMMARY
+
+Submission   Abstract  Intro  Prior Work  Approach  Results  Writing  Total
+443786457      10/10   15/15     19/20      30/30     17/20     3/5     94/100
+443874819      10/10   14/15     19/20      30/30     19/20     5/5     97/100
+444126196      10/10   15/15     20/20      30/30     20/20     5/5    100/100
+444172650       7/10   15/15     18/20      30/30     19/20     5/5     94/100
+444186411       8/10   15/15     19/20      30/30     20/20     5/5     97/100
+444381703       8/10   15/15     20/20      30/30     20/20     5/5     98/100
+
+Grader note: Submission 444381703 is marked 15 hours, 20 minutes late. The
+scores below are academic scores and do not include a late penalty.
+
+Grader note on Gradescope artifacts: Text obscured by the export overlay is not
+penalized. For Matthew Kwee, the unresolved citations/cross-references and the
+descriptions in place of Figure 1's plots were verified in the underlying report
+page images without the Gradescope overlay. Only these genuine report issues
+are considered in the relevant comments below.
+
+
+======================================================================
+Q1. ABSTRACT (10 POINTS)
+======================================================================
+
+443786457 - Matthew Kwee
+10/10. Clear, concise summary of the research goal, network approach, and main preliminary findings.
+
+443874819 - Aditi Jain, Ananya Devpura, Caleb Song
+10/10. Clear summary of the network, comparison methods, quantitative findings, and next steps. The abstract meets the 75-word limit.
+
+444126196 - Nadia Pevida, Ningrui Yang, Alex Beuerle
+10/10. Clear, concise summary of the problem, comparison methods, and main findings.
+
+444172650 - Aditya Ramesh, Sidharth Babu
+7/10. Summarizes the goal, approach, and findings. Deducted 3 points because the abstract is more than twice the 75-word limit and includes background that could be shortened.
+
+444186411 - Hanqing Yang
+8/10. Clear and concise summary of the goal and simulation. Deducted 2 points because the abstract does not state the main finding: all task items are processed, but the largest combined result covers only 9.2% of the task.
+
+444381703 - Iniyaa Mohanraj, Sam Istvan
+8/10. Clearly summarizes the goal, methods, and quantitative findings. Deducted 2 points because the abstract is approximately 85 words, exceeding the 75-word limit.
+
+
+======================================================================
+Q2. INTRODUCTION (15 POINTS)
+======================================================================
+
+443786457 - Matthew Kwee
+15/15. Strong practical motivation and three clearly stated research questions. The dependency example helps explain the problem.
+
+443874819 - Aditi Jain, Ananya Devpura, Caleb Song
+14/15. Clear practical motivation and a focused research question. Deducted 1 point because the stated incident percentage and repair-cost range need citations.
+
+444126196 - Nadia Pevida, Ningrui Yang, Alex Beuerle
+15/15. Strong practical motivation and a clear explanation of why routing policies matter. The objectives and scope follow naturally.
+
+444172650 - Aditya Ramesh, Sidharth Babu
+15/15. Clear motivation with concrete examples of agent collaboration. The focus on topology and information pooling is well explained.
+
+444186411 - Hanqing Yang
+15/15. Clear motivation and scope. The examples of splitting work and holding results explain why individual agent decisions can hinder the team.
+
+444381703 - Iniyaa Mohanraj, Sam Istvan
+15/15. Strong practical motivation and clearly defined objectives. The introduction explains why both highly connected landing points and gateways between regions matter.
+
+
+======================================================================
+Q3. PRIOR WORK (20 POINTS)
+======================================================================
+
+443786457 - Matthew Kwee
+19/20. Relevant studies are connected well to the project. Deducted 1 point because the broad claim that previous software-dependency studies mainly use undirected graphs or isolated manifest scans needs stronger support.
+
+443874819 - Aditi Jain, Ananya Devpura, Caleb Song
+19/20. Relevant studies are synthesized well and linked to the proposed analysis. Deducted 1 point for missing publication details in reference [1] and inconsistent publication details in reference [6].
+
+444126196 - Nadia Pevida, Ningrui Yang, Alex Beuerle
+20/20. Relevant studies are clearly connected to the project, and the report explains how the analysis extends them. References are consistently formatted.
+
+444172650 - Aditya Ramesh, Sidharth Babu
+18/20. Covers relevant work on agent collaboration and communication networks. Deducted 2 points because the report needs a clearer explanation of how this project differs from the closest studies of communication topology.
+
+444186411 - Hanqing Yang
+19/20. Relevant references with clear connections to the project. Deducted 1 point because the discussion mainly treats studies separately; more direct comparison would clarify the project's contribution.
+
+444381703 - Iniyaa Mohanraj, Sam Istvan
+20/20. Well-integrated discussion of relevant studies, with clear comparisons to the project's scope and modeling choices. References are consistently formatted.
+
+
+======================================================================
+Q4. APPROACH (30 POINTS)
+======================================================================
+
+443786457 - Matthew Kwee
+30/30. The directed dependency model and reverse graph are appropriate for studying potential vulnerability propagation. The assumptions, centrality analysis, and planned cascade comparisons provide a clear and well-motivated approach for M1.
+
+443874819 - Aditi Jain, Ananya Devpura, Caleb Song
+30/30. The network construction, attack comparisons, and earthquake model are well motivated and directly address the research question. The worked example and stated assumptions make the overall approach clear.
+
+444126196 - Nadia Pevida, Ningrui Yang, Alex Beuerle
+30/30. The network model and failure scenarios directly address the research questions. Comparing valley-free and unrestricted routing is well motivated, with clear assumptions and a helpful example.
+
+444172650 - Aditya Ramesh, Sidharth Babu
+30/30. The information-pooling task and topology comparisons provide a coherent way to study communication in agent networks. The simulation loop, worked example, and accuracy and cost measures make the approach clear and relevant to the project's goals.
+
+444186411 - Hanqing Yang
+30/30. The simulation is well suited to studying how local agent behaviors affect network evolution and collective progress. The agent actions and outcome measures are clearly defined, and the proposed extensions follow logically from the initial model.
+
+444381703 - Iniyaa Mohanraj, Sam Istvan
+30/30. The network model and removal experiments directly address the research questions. Dataset choices, graph construction, and modeling limitations are clearly explained, with a useful example.
+
+
+======================================================================
+Q5. PRELIMINARY RESULTS (20 POINTS)
+======================================================================
+
+443786457 - Matthew Kwee
+17/20. The tables provide a useful network baseline, with clear interpretation and next steps. Deducted 3 points because the degree-distribution and network plots described in Figure 1 are missing, and the resilience conclusions go beyond what the current structural results demonstrate.
+
+443874819 - Aditi Jain, Ananya Devpura, Caleb Song
+19/20. Strong figures and tables show meaningful preliminary findings, with useful interpretation and clear next steps and contributions. Deducted 1 point because the claim that omitting domestic links leaves country-level connectivity unaffected needs qualification or supporting evidence.
+
+444126196 - Nadia Pevida, Ningrui Yang, Alex Beuerle
+20/20. The figures and tables address the research questions clearly and support the conclusions. The report also explains limitations, useful robustness checks, next steps, and team contributions.
+
+444172650 - Aditya Ramesh, Sidharth Babu
+19/20. The topology comparisons show meaningful progress toward the project's goals, with useful interpretation, specific next steps, and clear team roles. Deducted 1 point because the explanations involving clustering and hub overload should be presented more cautiously; the comparisons do not distinguish their individual effects.
+
+444186411 - Hanqing Yang
+20/20. The figures clearly show how task processing can finish while result aggregation stalls. The discussion connects this outcome to the holding rule and identifies useful next experiments, providing a strong starting point for M1.
+
+444381703 - Iniyaa Mohanraj, Sam Istvan
+20/20. Clear figures and tables support the comparison of random and targeted failures. The report interprets the findings thoughtfully, acknowledges the model's limitations, and provides specific next steps and contributions.
+
+
+======================================================================
+Q6. WRITING STYLE (5 POINTS)
+======================================================================
+
+443786457 - Matthew Kwee
+3/5. The report is readable and within the page limit. Deducted 2 points for unresolved citations and cross-references in the report itself, including [?], Table ??, and Fig. ??.
+
+443874819 - Aditi Jain, Ananya Devpura, Caleb Song
+5/5. Clear, fluent writing in a well-organized IEEE layout within the four-page limit.
+
+444126196 - Nadia Pevida, Ningrui Yang, Alex Beuerle
+5/5. Clear, well-organized writing in a clean IEEE layout within the four-page limit.
+
+444172650 - Aditya Ramesh, Sidharth Babu
+5/5. Clear writing and a clean three-page IEEE layout. The report is organized and easy to follow.
+
+444186411 - Hanqing Yang
+5/5. Clear, fluent writing with readable figures, consistent references, and IEEE formatting within the four-page limit.
+
+444381703 - Iniyaa Mohanraj, Sam Istvan
+5/5. Clear, well-organized writing with readable visuals and consistent IEEE formatting within the four-page limit.

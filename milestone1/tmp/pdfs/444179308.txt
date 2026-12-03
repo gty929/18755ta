@@ -1,0 +1,123 @@
+
+--- PAGE 1 ---
+M1 report                                                      Graded
+
+
+Group
+Xinche Peng
+Yang Zhou
+Aidan Sawyer
+ View or edit group
+
+Total Points
+83 / 100 pts
+
+Question 1
+Abstract                                                                       10 / 10 pts
+
+ + 10 pts Excellent (9–10 pts)
+                 • Concise (≤75 words) and complete summary of goal, method, and findings
+                 • Strong clarity and no redundancy
+                 • Directly reflects the paper’s content
+
+              Scoring: this item awards 10 points; use a submission-specific adjustment to select 9 within this band.
+              Select only one performance level.
+
+ Clear summary of the graph-based approach and preliminary finding that accuracy decreases as operation count
+     increases. Please keep the abstract within 75 words.
+
+
+Question 2
+Introduction                                                                   13 / 15 pts
+
+ + 15 pts Excellent (13–15 pts)
+                 • Clear motivation and real-world relevance
+                 • Logical flow toward objectives
+                 • Clearly framed problem and scope
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 2 pts Helpful DAG example. −2: The gap in existing evaluations is unclear. The research question is too broad.
+
+
+Question 3
+Prior Work                                                                     14 / 20 pts
+
+ + 17 pts Good (14–17 pts)
+                 • Adequate (or 1–2 missing) citations but shallow discussion
+                 • Minor format or citation issues
+                 • Links to project weakly stated
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 3 pts Clear comparison with GSM8K. −6: Only one research paper and one textbook are cited. Key work on
+             controlled generation and structured reasoning evaluation is missing.
+
+--- PAGE 2 ---
+Question 4
+Approach                                                                      26 / 30 pts
+
+ + 26 pts Good (20–26 pts)
+                 • Partial network definition or missing assumptions
+                 • Steps of analysis somewhat unclear
+                 • Methods not well justified
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ + 0 pts Helpful DAG and forward/reverse examples. −4: Generator sampling rules and evaluation settings need more
+               detail.
+
+
+Question 5
+Preliminary Results                                                              17 / 20 pts
+
+ + 17 pts Good (14–17 pts)
+                 • Simple visuals or brief interpretation
+                 • Mentions results but lacks discussion
+                 • Future plans generic
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ + 0 pts Clear forward/reverse comparisons. −3: Discussion mostly describes the curves. Explanations and next steps
+          need more depth.
+
+
+Question 6
+Writing Style                                                                     3 / 5 pts
+
+ + 3 pts Needs Improvement (2–3 pts)
+                • Multiple format errors
+                • Frequent grammar issues
+                • Poor readability
+
+             Select only one performance level. The item awards the band maximum; use a submission-specific
+           adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+            deduction.
+
+           General TA notes: Strong reports: 88–95 points overall. Minor IEEE/citation errors: −1 to −2 points. Unclear
+             visuals or overlength (>4 pages): −2 to −3 points. Comment each section briefly for consistency and
+              specifically explain the problem when deducting points.
+
+ Readable IEEE layout, 4 pages. −2: The title remains “Paper Title.” An unresolved “Figure ??” reference is also present.
+
+--- PAGE 3 ---
+No questions assigned to the following page.
+
+--- PAGE 4 ---
+No questions assigned to the following page.
+
+--- PAGE 5 ---
+No questions assigned to the following page.
+
+--- PAGE 6 ---
+No questions assigned to the following page.
+
+--- PAGE 7 ---

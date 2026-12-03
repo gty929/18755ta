@@ -1,0 +1,10 @@
+# Core packages for Node2Vec Graph Learning Homework
+networkx>=3.5
+node2vec>=0.5.0
+scikit-learn>=1.7.0
+matplotlib==3.10.8
+umap-learn>=0.5.9
+numpy>=1.26.0
+pandas>=2.3.0
+scipy>=1.11.0
+jupyter>=1.0.0

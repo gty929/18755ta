@@ -1,0 +1,25 @@
+PAGE 1\nUngraded
+Homework 2
+Student
+Aditi Jain
+Total Points
+- / 100 pts
+Question 1
+Problem 1
+35 pts
+The rubric is hidden for this question.
+Question 2
+Problem 2
+35 pts
+The rubric is hidden for this question.
+Question 3
+Problem 3
+30 pts
+The rubric is hidden for this question.
+
+\nPAGE 2\nQuestion assigned to the following page: 1
+\nPAGE 3\nQuestion assigned to the following page: 1
+\nPAGE 4\nQuestion assigned to the following page: 2
+\nPAGE 5\nQuestion assigned to the following page: 2
+\nPAGE 6\nQuestion assigned to the following page: 3
+\nPAGE 7\n

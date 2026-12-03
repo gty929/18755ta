@@ -1,0 +1,120 @@
+
+--- PAGE 1 ---
+M1 report                                                      Graded
+
+
+Group
+Anna Chen
+Maggie Gong
+Mira Xiao
+ View or edit group
+
+Total Points
+91 / 100 pts
+
+Question 1
+Abstract                                                                       10 / 10 pts
+
+ + 10 pts Excellent (9–10 pts)
+                 • Concise (≤75 words) and complete summary of goal, method, and findings
+                 • Strong clarity and no redundancy
+                 • Directly reflects the paper’s content
+
+              Scoring: this item awards 10 points; use a submission-specific adjustment to select 9 within this band.
+              Select only one performance level.
+
+ Clear and concise summary of the research goal, approach, and preliminary findings.
+
+
+Question 2
+Introduction                                                                   15 / 15 pts
+
+ + 15 pts Excellent (13–15 pts)
+                 • Clear motivation and real-world relevance
+                 • Logical flow toward objectives
+                 • Clearly framed problem and scope
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ + 0 pts Clear motivation and focused research questions. Good distinction between current work and future
+            experiments.
+
+
+Question 3
+Prior Work                                                                     17 / 20 pts
+
+ + 17 pts Good (14–17 pts)
+                 • Adequate (or 1–2 missing) citations but shallow discussion
+                 • Minor format or citation issues
+                 • Links to project weakly stated
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ + 0 pts Clear discussion of prior methods and their limitations. −3: AML examples focus on Bitcoin. Coverage of
+           bank-account transaction studies is limited.
+
+--- PAGE 2 ---
+Question 4
+Approach                                                                      27 / 30 pts
+
+ + 30 pts Excellent (27–30 pts)
+                 • Defines dataset and network (nodes/edges/weights)
+                 • States assumptions & research questions
+                 • Explains methods with reasoning and small example
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 3 pts Clear network definition and leakage-aware evaluation. −3: The planned historical network features are not
+             specified.
+
+
+Question 5
+Preliminary Results                                                              17 / 20 pts
+
+ + 17 pts Good (14–17 pts)
+                 • Simple visuals or brief interpretation
+                 • Mentions results but lacks discussion
+                 • Future plans generic
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ + 0 pts Useful analysis of payment-format effects. Clear roles. −3: Results remain mostly descriptive. The main
+           network and detection questions are still open.
+
+
+Question 6
+Writing Style                                                                     5 / 5 pts
+
+ + 5 pts Excellent (5 pts)
+                • IEEE format, ≤4 pages
+                • Fluent writing, proper grammar
+                • Clean layout and correct citations
+
+             Select only one performance level. The item awards the band maximum; use a submission-specific
+           adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+            deduction.
+
+           General TA notes: Strong reports: 88–95 points overall. Minor IEEE/citation errors: −1 to −2 points. Unclear
+             visuals or overlength (>4 pages): −2 to −3 points. Comment each section briefly for consistency and
+              specifically explain the problem when deducting points.
+
+ IEEE format, 3 pages. Clear writing and clean layout.
+
+--- PAGE 3 ---
+No questions assigned to the following page.
+
+--- PAGE 4 ---
+No questions assigned to the following page.
+
+--- PAGE 5 ---
+No questions assigned to the following page.
+
+--- PAGE 6 ---

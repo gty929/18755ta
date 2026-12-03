@@ -1,0 +1,127 @@
+
+--- PAGE 1 ---
+M1 report                                                      Graded
+
+
+Group
+Pareekshith Krishna
+Benjamin Schlossman
+Joshua Smith
+ View or edit group
+
+Total Points
+90 / 100 pts
+
+Question 1
+Abstract                                                                        9 / 10 pts
+
+ + 10 pts Excellent (9–10 pts)
+                 • Concise (≤75 words) and complete summary of goal, method, and findings
+                 • Strong clarity and no redundancy
+                 • Directly reflects the paper’s content
+
+              Scoring: this item awards 10 points; use a submission-specific adjustment to select 9 within this band.
+              Select only one performance level.
+
+ − 1 pt 9/10. Concise and complete, with goal, network, tests and findings. -1: "class" is unclear, and the Q3 merit
+          network is only hinted at ("endeavor to see").
+
+
+Question 2
+Introduction                                                                   15 / 15 pts
+
+ + 15 pts Excellent (13–15 pts)
+                 • Clear motivation and real-world relevance
+                 • Logical flow toward objectives
+                 • Clearly framed problem and scope
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ 15/15. Clear motivation (41-point margin) that flows into three research questions. Scope is clear and separates
+     preference from bias.
+
+
+Question 3
+Prior Work                                                                     16 / 20 pts
+
+ + 20 pts Excellent (18–20 pts)
+                 • ≥ required citations; integrated synthesis (not a list)
+                 • Explains relationship to prior work
+                 • Proper IEEE format used consistently
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 4 pts 16/20. Three related studies are discussed and tied to the project. IEEE format is fine. -4: Few related studies.
+          The network methods used (Louvain/modularity, null models, cosine k-NN similarity graphs, ARI) are not
+             cited or discussed.
+
+--- PAGE 2 ---
+Question 4
+Approach                                                                      27 / 30 pts
+
+ + 30 pts Excellent (27–30 pts)
+                 • Defines dataset and network (nodes/edges/weights)
+                 • States assumptions & research questions
+                 • Explains methods with reasoning and small example
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 3 pts 27/30. Nodes, edges and weights of the bipartite voter-player network are clearly defined. The permutation-
+              test design, assumptions and stability checks are well reasoned. -3: The Q3 merit network is not yet concrete:
+                   it does not say how "A outscores B on an explicit merit model" is computed or weighted. The k=8 neighbor
+           graph is only justified by sensitivity.
+
+
+Question 5
+Preliminary Results                                                              19 / 20 pts
+
+ + 20 pts Excellent (18–20 pts)
+                 • Shows interpretable visuals/tables
+                 • Connects results to questions
+                 • Describes next steps & clear division of labor
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 1 pt 19/20. Good tables and figure, with careful interpretation (multiple comparisons, imbalanced candidate pool,
+       Q vs. null). Clear next steps and division of labor. -1: Fig. 1 shows only 4 selected countries. A view of all home-
+           voter differences would better support the +4.1 aggregate claim.
+
+
+Question 6
+Writing Style                                                                     4 / 5 pts
+
+ + 5 pts Excellent (5 pts)
+                • IEEE format, ≤4 pages
+                • Fluent writing, proper grammar
+                • Clean layout and correct citations
+
+             Select only one performance level. The item awards the band maximum; use a submission-specific
+           adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+            deduction.
+
+           General TA notes: Strong reports: 88–95 points overall. Minor IEEE/citation errors: −1 to −2 points. Unclear
+             visuals or overlength (>4 pages): −2 to −3 points. Comment each section briefly for consistency and
+              specifically explain the problem when deducting points.
+
+ − 1 pt 4/5. IEEE format, 3 pages, clean layout. -1: Raw LaTeX shows in the text ("($k=5,8,12$)"). Some grammar slips
+           ("cannot be constituted to be", "should not be immediately be considered", "differences from the overall
+           voting differences").
+
+--- PAGE 3 ---
+No questions assigned to the following page.
+
+--- PAGE 4 ---
+No questions assigned to the following page.
+
+--- PAGE 5 ---
+No questions assigned to the following page.
+
+--- PAGE 6 ---

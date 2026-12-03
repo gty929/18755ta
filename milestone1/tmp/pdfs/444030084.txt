@@ -1,0 +1,126 @@
+
+--- PAGE 1 ---
+M1 report                                                      Graded
+
+
+Group
+Steve Cho
+Kushal Agrawal
+ View or edit group
+
+Total Points
+90 / 100 pts
+
+Question 1
+Abstract                                                                        8 / 10 pts
+
+ + 10 pts Excellent (9–10 pts)
+                 • Concise (≤75 words) and complete summary of goal, method, and findings
+                 • Strong clarity and no redundancy
+                 • Directly reflects the paper’s content
+
+              Scoring: this item awards 10 points; use a submission-specific adjustment to select 9 within this band.
+              Select only one performance level.
+
+ − 2 pts 8/10. Clear goal, method and findings. -2: 103 words (limit 75). The last two sentences are future plans that
+            could be cut.
+
+
+Question 2
+Introduction                                                                   14 / 15 pts
+
+ + 15 pts Excellent (13–15 pts)
+                 • Clear motivation and real-world relevance
+                 • Logical flow toward objectives
+                 • Clearly framed problem and scope
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 1 pt 14/15. Clear problem, aim and plan. -1: Real-world relevance is stated in general terms only. Add a concrete
+          commercial NoC example or evidence of the bottleneck.
+
+
+Question 3
+Prior Work                                                                     16 / 20 pts
+
+ + 20 pts Excellent (18–20 pts)
+                 • ≥ required citations; integrated synthesis (not a list)
+                 • Explains relationship to prior work
+                 • Proper IEEE format used consistently
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 4 pts 16/20. The discussion is integrated and says how the project differs. IEEE format is consistent. -4: Only two
+             prior studies are discussed (Bakhoda, Pande). The other references are tools or textbooks. There is no prior
+          work on graph-theoretic analysis or prediction of NoC performance, which is this project's core claim.
+
+--- PAGE 2 ---
+Question 4
+Approach                                                                      28 / 30 pts
+
+ + 30 pts Excellent (27–30 pts)
+                 • Defines dataset and network (nodes/edges/weights)
+                 • States assumptions & research questions
+                 • Explains methods with reasoning and small example
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 2 pts 28/30. Excellent. Network, routing, traffic and assumptions are explicit. Clear RQs, equations, and a worked
+           bit-complement example. -2: RQ3 is marked "Method TBD".
+
+
+Question 5
+Preliminary Results                                                              19 / 20 pts
+
+ + 20 pts Excellent (18–20 pts)
+                 • Shows interpretable visuals/tables
+                 • Connects results to questions
+                 • Describes next steps & clear division of labor
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 1 pt 19/20. Strong figures and table, clear links to RQ1/RQ2, and good analysis of where the graph model fails.
+           Clear next steps and roles. -1: The RQ1 fit (R^2 = 1.000) is expected by construction (identical 1-cycle routers
+         and links), so it is more a sanity check than a finding. The conclusion mentions a Torus deadlock that the
+            results do not report.
+
+
+Question 6
+Writing Style                                                                     5 / 5 pts
+
+ + 5 pts Excellent (5 pts)
+                • IEEE format, ≤4 pages
+                • Fluent writing, proper grammar
+                • Clean layout and correct citations
+
+             Select only one performance level. The item awards the band maximum; use a submission-specific
+           adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+            deduction.
+
+           General TA notes: Strong reports: 88–95 points overall. Minor IEEE/citation errors: −1 to −2 points. Unclear
+             visuals or overlength (>4 pages): −2 to −3 points. Comment each section briefly for consistency and
+              specifically explain the problem when deducting points.
+
+ 5/5. IEEE format, 4 pages, fluent, clean. AI use is disclosed.
+
+--- PAGE 3 ---
+No questions assigned to the following page.
+
+--- PAGE 4 ---
+No questions assigned to the following page.
+
+--- PAGE 5 ---
+No questions assigned to the following page.
+
+--- PAGE 6 ---
+No questions assigned to the following page.
+
+--- PAGE 7 ---

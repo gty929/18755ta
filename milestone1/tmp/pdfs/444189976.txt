@@ -1,0 +1,129 @@
+
+--- PAGE 1 ---
+M1 report                                                      Graded
+
+
+Group
+Liam Tang
+Karthik Karthik Sridhar
+ View or edit group
+
+Total Points
+88 / 100 pts
+
+Question 1
+Abstract                                                                       10 / 10 pts
+
+ + 10 pts Excellent (9–10 pts)
+                 • Concise (≤75 words) and complete summary of goal, method, and findings
+                 • Strong clarity and no redundancy
+                 • Directly reflects the paper’s content
+
+              Scoring: this item awards 10 points; use a submission-specific adjustment to select 9 within this band.
+              Select only one performance level.
+
+ 10/10. Concise (56 words). Goal, method and quantitative findings, with scope and future work.
+
+
+Question 2
+Introduction                                                                   13 / 15 pts
+
+ + 15 pts Excellent (13–15 pts)
+                 • Clear motivation and real-world relevance
+                 • Logical flow toward objectives
+                 • Clearly framed problem and scope
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 2 pts 13/15. Clear problem and research question, with careful framing. -2: Real-world relevance is thin (why
+             limited history and cold start matter in deployed systems). The main RQ (limited history) is not yet addressed
+              in M1, so the link from intro to current work is weak.
+
+
+Question 3
+Prior Work                                                                     17 / 20 pts
+
+ + 20 pts Excellent (18–20 pts)
+                 • ≥ required citations; integrated synthesis (not a list)
+                 • Explains relationship to prior work
+                 • Proper IEEE format used consistently
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 3 pts 17/20. Integrated synthesis that explains how each method is adapted. IEEE format. -3: Only three method
+            papers, and two references are dataset citations. No recent graph-based recommender work (e.g., GNN
+          recommenders such as PinSage or LightGCN).
+
+--- PAGE 2 ---
+Question 4
+Approach                                                                      26 / 30 pts
+
+ + 30 pts Excellent (27–30 pts)
+                 • Defines dataset and network (nodes/edges/weights)
+                 • States assumptions & research questions
+                 • Explains methods with reasoning and small example
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 4 pts 26/30. Dataset and bipartite network are well defined. Positive-rating assumption, formulas, and an Alice ->
+            Film A -> Bob -> Film B example. -4: Two of the three methods (popularity, item-cosine CF) are not specific to
+           network analysis. The planned network parts (community structure, node2vec, limited-history experiments)
+            are not described in Approach, so the network focus is light given the project guidelines.
+
+
+Question 5
+Preliminary Results                                                              18 / 20 pts
+
+ + 20 pts Excellent (18–20 pts)
+                 • Shows interpretable visuals/tables
+                 • Connects results to questions
+                 • Describes next steps & clear division of labor
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 2 pts 18/20. Clear results table, paired bootstrap CI, honest limitations, concrete next steps with dates, and
+             division of labor. -2: Fig. 1 axis labels and legend are too small to read. Results do not yet address the main
+             limited-history question.
+
+
+Question 6
+Writing Style                                                                     4 / 5 pts
+
+ + 5 pts Excellent (5 pts)
+                • IEEE format, ≤4 pages
+                • Fluent writing, proper grammar
+                • Clean layout and correct citations
+
+             Select only one performance level. The item awards the band maximum; use a submission-specific
+           adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+            deduction.
+
+           General TA notes: Strong reports: 88–95 points overall. Minor IEEE/citation errors: −1 to −2 points. Unclear
+             visuals or overlength (>4 pages): −2 to −3 points. Comment each section briefly for consistency and
+              specifically explain the problem when deducting points.
+
+ − 1 pt 4/5. IEEE format, 4 pages, fluent, correct citations. -1: Missing "ff" ligatures ("dif usion", "dif iculties"). The
+          "FIGURE 1." caption style and placement are not IEEE. Some repetition ("remain future work" appears three
+            times).
+
+--- PAGE 3 ---
+No questions assigned to the following page.
+
+--- PAGE 4 ---
+No questions assigned to the following page.
+
+--- PAGE 5 ---
+No questions assigned to the following page.
+
+--- PAGE 6 ---
+No questions assigned to the following page.
+
+--- PAGE 7 ---

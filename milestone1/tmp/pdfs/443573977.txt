@@ -1,0 +1,125 @@
+
+--- PAGE 1 ---
+M1 report                                                      Graded
+
+
+Group
+Searen Da
+Anod Huang
+ View or edit group
+
+Total Points
+93 / 100 pts
+
+Question 1
+Abstract                                                                        9 / 10 pts
+
+ + 10 pts Excellent (9–10 pts)
+                 • Concise (≤75 words) and complete summary of goal, method, and findings
+                 • Strong clarity and no redundancy
+                 • Directly reflects the paper’s content
+
+              Scoring: this item awards 10 points; use a submission-specific adjustment to select 9 within this band.
+              Select only one performance level.
+
+ − 1 pt 9/10. Concise (~63 words) with clear goal and method. -1: Findings are qualitative. Give the size of the effect
+           (about 55% fewer infections) and mention the surveillance result.
+
+
+Question 2
+Introduction                                                                   15 / 15 pts
+
+ + 15 pts Excellent (13–15 pts)
+                 • Clear motivation and real-world relevance
+                 • Logical flow toward objectives
+                 • Clearly framed problem and scope
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ 15/15. Clear real-world motivation, central question and objectives. Logical flow.
+
+
+Question 3
+Prior Work                                                                     19 / 20 pts
+
+ + 20 pts Excellent (18–20 pts)
+                 • ≥ required citations; integrated synthesis (not a list)
+                 • Explains relationship to prior work
+                 • Proper IEEE format used consistently
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 1 pt 19/20. Six well-chosen references. Each is integrated with how the project uses or extends it. IEEE format is
+            consistent. -1: Only Cohen et al. covers targeting strategies. Add work that compares targeting on temporal or
+           empirical contact networks.
+
+--- PAGE 2 ---
+Question 4
+Approach                                                                      28 / 30 pts
+
+ + 30 pts Excellent (27–30 pts)
+                 • Defines dataset and network (nodes/edges/weights)
+                 • States assumptions & research questions
+                 • Explains methods with reasoning and small example
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 2 pts 28/30. Very thorough. Static and temporal networks, weights, train/eval split, strategies, SIR and surveillance
+           assumptions are all explicit, with an example. -2: Very dense. The RQs only appear at the end of Approach
+              (Sec. III-G), so the reader sees many details before knowing the questions. There is no network figure.
+
+
+Question 5
+Preliminary Results                                                              17 / 20 pts
+
+ + 20 pts Excellent (18–20 pts)
+                 • Shows interpretable visuals/tables
+                 • Connects results to questions
+                 • Describes next steps & clear division of labor
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 3 pts 17/20. Good tables with paired CIs, careful interpretation, and member contributions. -3: Tables only, no
+             figures (the 5-30% budget curves and sensitivity grid were run but not shown). The static-vs-temporal
+           comparison (RQ3) is only described in words. Next steps are generic ("consolidate budget curves").
+
+
+Question 6
+Writing Style                                                                     5 / 5 pts
+
+ + 5 pts Excellent (5 pts)
+                • IEEE format, ≤4 pages
+                • Fluent writing, proper grammar
+                • Clean layout and correct citations
+
+             Select only one performance level. The item awards the band maximum; use a submission-specific
+           adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+            deduction.
+
+           General TA notes: Strong reports: 88–95 points overall. Minor IEEE/citation errors: −1 to −2 points. Unclear
+             visuals or overlength (>4 pages): −2 to −3 points. Comment each section briefly for consistency and
+              specifically explain the problem when deducting points.
+
+ 5/5. IEEE format, 4 pages, fluent, correct citations.
+
+--- PAGE 3 ---
+No questions assigned to the following page.
+
+--- PAGE 4 ---
+No questions assigned to the following page.
+
+--- PAGE 5 ---
+No questions assigned to the following page.
+
+--- PAGE 6 ---
+No questions assigned to the following page.
+
+--- PAGE 7 ---

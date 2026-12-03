@@ -1,0 +1,125 @@
+
+--- PAGE 1 ---
+M1 report                                                      Graded
+
+
+Group
+Junseo Lee
+Bale Zhan
+ View or edit group
+
+Total Points
+74 / 100 pts
+
+Question 1
+Abstract                                                                        8 / 10 pts
+
+ + 10 pts Excellent (9–10 pts)
+                 • Concise (≤75 words) and complete summary of goal, method, and findings
+                 • Strong clarity and no redundancy
+                 • Directly reflects the paper’s content
+
+              Scoring: this item awards 10 points; use a submission-specific adjustment to select 9 within this band.
+              Select only one performance level.
+
+ − 2 pts 8/10. Concrete numbers and the main analyses. -2: No motivation or clear goal statement. The method
+            "time-frequency same-weight scoring analysis" is unclear. Grammar issue in the last clause.
+
+
+Question 2
+Introduction                                                                   12 / 15 pts
+
+ + 15 pts Excellent (13–15 pts)
+                 • Clear motivation and real-world relevance
+                 • Logical flow toward objectives
+                 • Clearly framed problem and scope
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 3 pts 12/15. Concrete problem (no direct ICN-PIT flight) and three objectives. -3: One short paragraph. Motivation
+                is narrow (CMU students) and lacks wider relevance. There are no explicit research questions.
+
+
+Question 3
+Prior Work                                                                     13 / 20 pts
+
+ + 20 pts Excellent (18–20 pts)
+                 • ≥ required citations; integrated synthesis (not a list)
+                 • Explains relationship to prior work
+                 • Proper IEEE format used consistently
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 7 pts 13/20. Two journal papers, each linked to a design choice (directed edges, ATL removal). -7: Too few
+             references. Reference [3] is cut off (no journal, volume or year). References are not in IEEE format.
+
+--- PAGE 2 ---
+Question 4
+Approach                                                                      22 / 30 pts
+
+ + 30 pts Excellent (27–30 pts)
+                 • Defines dataset and network (nodes/edges/weights)
+                 • States assumptions & research questions
+                 • Explains methods with reasoning and small example
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 8 pts 22/30. The network is defined (airports, directed segments, monthly frequency weights), and data filtering is
+               clear. -8: Steps are hard to follow ("thresholds for the lowest 1, 2, 4, 8 classes"). The S_h formula renders
+            broken, and the normalization of S^t and S^f is not defined. The 50/50 weighting is not justified. Layover
+           time is ignored. Network analysis is limited to path enumeration and removing one hub at a time.
+
+
+Question 5
+Preliminary Results                                                              16 / 20 pts
+
+ + 20 pts Excellent (18–20 pts)
+                 • Shows interpretable visuals/tables
+                 • Connects results to questions
+                 • Describes next steps & clear division of labor
+
+              Select only one performance level. The item awards the band maximum; use a submission-specific
+            adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+             deduction.
+
+ − 4 pts 16/20. The results answer the hub question (removal counts, threshold effect, ranking). Next steps are
+              specific, with a timeline and roles. -4: Interpretation is brief. Visuals are simple (a three-bar chart, and Fig. 1 is
+            only an illustration). The ranking leaves out transfer time.
+
+
+Question 6
+Writing Style                                                                     3 / 5 pts
+
+ + 5 pts Excellent (5 pts)
+                • IEEE format, ≤4 pages
+                • Fluent writing, proper grammar
+                • Clean layout and correct citations
+
+             Select only one performance level. The item awards the band maximum; use a submission-specific
+           adjustment for a lower score within the stated range. Briefly comment on this section and explain any
+            deduction.
+
+           General TA notes: Strong reports: 88–95 points overall. Minor IEEE/citation errors: −1 to −2 points. Unclear
+             visuals or overlength (>4 pages): −2 to −3 points. Comment each section briefly for consistency and
+              specifically explain the problem when deducting points.
+
+ − 2 pts 3/5. IEEE template, 3 pages. -2: Frequent grammar issues ("gives us thoughts to analyze", "has universality").
+          The equation and subscripts render broken. "Fig. 1." and "Figure 1:" are duplicated. Reference [3] is cut off.
+          Page 3 is mostly empty.
+
+--- PAGE 3 ---
+No questions assigned to the following page.
+
+--- PAGE 4 ---
+No questions assigned to the following page.
+
+--- PAGE 5 ---
+No questions assigned to the following page.
+
+--- PAGE 6 ---

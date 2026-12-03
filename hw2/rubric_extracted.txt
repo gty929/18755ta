@@ -1,0 +1,391 @@
+PAGE 1\n        
+18-755: Networks in the Real World 
+Fall 2025 
+Homework #2 – Due 09/24/24 11:59pm local time (Eastern Time 
+for Pittsburgh students, Pacific Time for SV students) 
+Be sure to review the notes at the end of this document before starting the problems. 
+Problem 1 (35 pts) (Charles) 
+File “arXiv_lcc.gml” is an undirected network of scientific collaborations between authors who 
+submitted to General Relativity and Quantum Cosmology. 
+a)
+Visualize and calculate the average degree, average path length, diameter, average clustering 
+coefficient, and global clustering coefficient of this network. (12 pts) 
+ 
+(2 pts) Average degree: 6.46.   
+(2 pts) Average path length: 6.05 
+(2 pts) Diameter: 17 
+(2 pts) Average clustering coefficient: 0.557 or 0.665 	
+  
+(depending on the method) 
+(2 pts) Global clustering coefficient: 0.629 
+2 pts for visualization 
+Example of a visualization that should get only 1 point: 
+ 
+                                                                  
+ 1
+                                                                                                                      
+\nPAGE 2\nb)
+Plot the degree distribution in four different ways as in the example shown at the end of  
+Lecture 5: i) P(degree = k) as a function of k in linear scale; ii) P(degree = k) as a function of 
+k in log-log scale with linear binning of the histogram; iii) P(degree = k) as a function of k in 
+log-log scale and logarithmic binning; and iv) P(degree>k) as a function of k, i.e., the 
+complementary cumulative distribution function (CCDF), in log-log scale. (12 pts) 
+Grading 
+criteria:
+x-axis
+y-axis 
+shape
+example
+Linear 
+PDF
+[0, ~80] with 
+linear scale
+[0, 0.2] with 
+linear scale
+should match 
+example 
+exactly
+Log-log 
+PDF with 
+Linear 
+Binning
+[0, ~102] 
+with log 
+scale
+[~10-1, ~10-4] 
+with log 
+scale – 
+bounds will 
+depend on 
+the bin sizes 
+but should 
+NOT go 
+above 100
+should look 
+similar to the 
+example, 
+may have 
+fewer points 
+but a similar 
+shape
+Log-log 
+PDF with 
+Log 
+Binning
+[0, ~102] 
+with log 
+scale
+[~10-1, ~10-3] 
+with log 
+scale – 
+bounds will 
+depend on 
+the bin sizes 
+but should 
+NOT go 
+above 100
+should look 
+similar to the 
+example, 
+points should 
+be evenly 
+spaced 
+across the x-
+axis (unlike 
+linear 
+binning) 
+ 2
+\nPAGE 3\n^ 3 pts for each plot 
+c)
+Generate 5,000 poisson-distributed numbers with a mean identical to the average degree. Plot 
+the rank-frequency plot in log-log scale. Compare this plot with the result in b). Does the 
+collaboration network appear to be a scale-free network? Why or why not? (11 pts) 
+This collaboration network 
+appears to be a scale-free 
+network since it seems to follow 
+a power law distribution rather 
+than an poisson one. While the 
+CCDF of the collaboration 
+network’s degree distribution is 
+not quite linear, it appears to be 
+more linear than the slope of the 
+poisson distribution graph 
+indicating that the network is 
+significantly different than a 
+random graph with the same 
+mean degree. 
+     However: Since the 
+collaboration network appears to follow a power-law distribution with an exponential cut-off, it is 
+not a clear-cut case. Therefore, acceptable answers may conclude that the network is either scale-
+free or not scale-free as long as the supporting evidence is consistent with the conclusion drawn.  
+3 pts for plot 
+3 pts argue it is different than the Poisson dist. 
+5 pts for conclusion  
+	
+(If concluded scale free it should mention linearity / power law) (else -2) 
+	
+(If concluded not scale free it should mention violation of linearity / power law) (else -2) 
+Log-log 
+CCDF
+[0, ~102] 
+with log 
+scale
+[100, ~10-4] 
+with log 
+scale
+should match 
+example 
+exactly
+ 3
+\nPAGE 4\nProblem 2 (35 pts) (Ritvika) 
+a)
+Consider the G(n; p) model with n = 500. What values of p would theoretically give you 
+networks with average degrees of 0.8, 1, 2, and 8? What would the expected densities of these 
+networks be, where the density of a graph is defined as the total number of edges in the graph 
+divided by the maximum number of edges given its number of nodes (i.e., density = 
+) 
+(10 pts) 
+  so 
+ 
+ 
+ 
+,  
+ 
+, 
+ 
+ 
+Since p is the probability of a link being in the network, the expected density = p for each 
+network. Consequently, the expected densities are also: 0.0016, 0.002, 0.004, and 0.016. 
+6 pts for average degree (1.5 for each value), 4 pts for density (1pt for each) 
+b)
+Using the values of p used in part (a) and n=500, generate four instances of G(n;p). Visualize 
+these networks and list their actual average degree, number of components in the network, 
+and number of nodes in the largest component of the network. Additionally, include the size 
+distribution of the components in each network (e.g., this can be obtained in Gephi by 
+running “Connected Components’ in the Network Overview panel). (16 pts – 4pts/instance) 
+Grading notes:  
+-
+Avg degree should be close to +/- 0.1 of the expected average degree (0.8, 1, 2, 8) 
+-
+Number of components should be relatively close to the examples below and 
+definitely have the following relationship: 
+o
+number of components decreases as p increases 
+o
+size of the largest component increases as p increases 
+-
+Visualizations should allow you to see the formation of the giant component as p 
+increases – no credit if no attempt was made to find a useful layout for the graphs 
+-
+Size distributions should look similar (but not match exactly) the ones in the 
+examples below and be consistent with number of components and size of the largest 
+component provided for each network 
+ 
+m
+(
+n
+2)
+avg degree  =  (N −1)p
+pa  =  0.8/499  =  0.0016
+pb  =  1/499  =  0.002
+pc  =  2/499  =  0.004
+pc  =  8/499  =  0.016
+ 4
+\nPAGE 5\nFor p = 0.0016: 
+Average degree = 0.75 
+Number of components: 313 
+Size of largest component: 10  
+ 
+For p = 0.002: 
+Average degree = 0.96 
+Number of components: 261 
+Size of largest component: 25  
+ 
+For p = 0.004:  
+Average degree = 1.9 
+Number of components: 91 
+Size of largest component: 383  
+ 
+ 
+For p = 0.016:  
+Average degree = 7.976 
+Number of components: 1 
+Size of largest component: 500  
+ 5
+\nPAGE 6\nc)
+For each of the four instances of the G(n;p) model generated above, compute the average 
+clustering coefficient and global clustering coefficient. Compare these values with the 
+clustering coefficient definition introduced for random graphs (i.e., conditional probability 
+that 
+ and 
+ are connected given that they have a common neighbor). (9 pts) 
+We know that the expected average and global clustering coefficients are approximately p for 
+ER graphs. The results from the generated graphs are in alignment with this. Both the average 
+and global clustering coefficients are within +/- 0.003 of p for all the networks. The small 
+variations are expected since the networks are generated randomly. 
+4pts for the values, 5 pts for the explanation 
+Problem 3 (30 pts) (Martin) 
+Based on the concepts of characteristic path length and clustering coefficient learned in class, 
+study the impact of increased randomness in the lattice network structure using a regular lattice 
+with n = 100 nodes and connectivity k = 4 (i.e., each node has 4 undirected links to its neighbors). 
+To introduce some randomness, we will also re-wire some of its edges. More precisely, proceed 
+as follows: 
+-
+Consider first a regular lattice where nodes are distributed uniformly over a circle; each 
+node is directly connected to its first and second immediate neighbors, that is, k = 4 as 
+discussed in class. 
+-
+For each node and the edge connecting it to its first and second order neighbors 
+(clockwise), re-wire this edge with a probability p to a new node chosen uniformly at 
+random over the entire circle. If the two nodes are already connected, then leave the edge 
+as it was. Stop iterating when each node was considered exactly once. 
+a)
+Visualize the networks for p = 0, 0.1, 0.25, and 1 and report their average path lengths and 
+average clustering coefficients. (In Gephi, installing the “Circular Layout” plugin (under 
+Tools > Plugins), and then selecting “Interval” for “Order Nodes by” when you run the 
+circular layout can be useful for visualizing these networks.) (16pts – 4pts/instance) 
+v_i
+v_ j
+p = 0.0016
+p = 0.002
+p = 0.004
+p = 0.016
+Average Clustering
+0.0
+0.0
+0.004
+0.019
+Global Clustering
+0.0
+0.0
+0.003
+0.019
+ 6
+\nPAGE 7\nb)
+Using a logarithmic scale, now vary the probability p between 0.0001 and 1 with at least 100 
+steps. Record the average path length and average clustering coefficient for the resulting 
+network from each value of p. Plot on the same graph the normalized values of the 
+characteristic path length and clustering coefficient, that is L(p)/L(0) and C(p)/C(0), the plot 
+should be in log-log scale. Comment on the results you obtain by explaining the trends and 
+Grading 
+criteria:
+notes
+ example values
+example figure
+p = 0
+values must equal the 
+example values and figure 
+should be similar and 
+show the correct network 
+structure (i.e., no short 
+cuts across the network)
+Average path length: 
+12.88 
+Average clustering 
+coefficient: 0.5 
+p = 0.1
+values should be 
+somewhat similar to the 
+example values and figure 
+should be similar and 
+show the correct network 
+structure (i.e., a few short 
+cuts across the network)
+Average path length: 5.34 
+Average clustering 
+coefficient: 0.397
+p = 0.25
+values should be 
+somewhat similar to the 
+example values and figure 
+should be similar and 
+show the correct network 
+structure (i.e., many short 
+cuts across the network)
+Average path length: 4.17 
+Average clustering 
+coefficient: 0.253
+p = 1
+values should be similar 
+to the example values and 
+figure should show the 
+correct network structure 
+(i.e., a random graph)
+Average path length: 3.46 
+Average clustering 
+coefficient: 0.024  
+ 7
+\nPAGE 8\nrelationship between the clustering and path length as p is varied. Is it what you expect? (14 
+pts – 6 pts for the figure, 8 pts for the explanation) 
+ 
+This plot illustrates the characteristics of small 
+world networks and is what we would expect.  
+By introducing a limited amount of 
+randomness to the lattice network, we are able 
+to find a range of p values for which the 
+clustering was high and the path length was 
+relatively lower. This is because the 
+randomness shortens the path length before it 
+impacts the clustering of the network. These 
+are desirable characteristics for a network to 
+have because it means we can maintain the 
+tight community of the network but also get 
+shorter path lengths. 
+Note: Either version of the plot (y-axis log 
+scale (top) or not log scale (bottom) are 
+acceptable for this question.  
+	
+ 
+	
+(-1 If y axis is on linear scale) 
+	
+(-2 If y axis is not normalized scale) 
+	
+(-2 If points are not linearly spaced i.e. 
+generated p values are linearly scaled) 
+	
+(-4 If there is an increasing trend in any 
+metrics) 
+ 8
+\nPAGE 9\nNotes: 
+-
+You can use Python, MATLAB or any other software you may find useful. If you are 
+using Python, the following libraries may be helpful: NetworkX, Igraph, NetworKit, etc. 
+You will likely find NetworkX to contain the largest selection of pre-written functions, 
+though it tends to be the slowest. Igraph and NetworKit run C/C++ in the back so they 
+tend to be faster (especially when the network is large), but they may contain fewer 
+functions. If you are using MATLAB, the following library may be helpful: http://
+strategic.mit.edu/downloads.php?page=matlab networks. 
+-
+The homework problems in this class are designed to be solvable without AI assistance. 
+You may use AI tools to deepen your understanding of concepts or to generate code 
+snippets for analysis, but you may not use them to produce answers to homework 
+problems or to interpret specific networks provided in assignments. 
+o Appropriate use examples: 
+▪ Asking for an explanation of what the clustering coefficient measures in 
+general. 
+▪ Requesting sample code to calculate the clustering coefficient of a 
+generic graph. 
+o Inappropriate use examples: 
+▪ Asking an AI tool to answer a conceptual or interpretive question that is 
+directly posed in the homework. 
+▪Asking an AI tool to directly compute or return the clustering coefficient 
+for a given homework dataset. 
+-
+It is beneficial to show your work and explain your thought process as this may help you earn 
+partial credit. 
+-
+Cite all outside resources used to solve the problems in both your code and your writeup.   
+-
+You should prepare your written answers using either Word or Latex and create a single PDF 
+file for the writeup. Submit this PDF file to Gradescope. 
+-
+Separately, put the source code and all related files for each problem (as needed) in a folder. 
+These folders should be named “Problem1”, “Problem2” and “Problem3”. Note, if you use a 
+Jupyter Notebook to produce your solutions, please download the file as a python file as well 
+and include it in the respective problem folder. Finally, compress the source code folder and 
+submit it to Gradescope. 
+-
+Work individually on all problems. 
+Good luck! 
+ 9
