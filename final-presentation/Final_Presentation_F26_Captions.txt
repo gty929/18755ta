@@ -1,0 +1,476 @@
+18-755 Final Presentation Captions
+November 30, 2026 | Monday session
+
+Extracted from the recording's automatic captions. Speaker labels and recognition errors are retained.
+Timestamps are elapsed minutes:seconds from the start of the source recording.
+The slides PDF uses the same time base.
+
+TEAM INDEX
+Team 08  00:00-08:33  Suspicious Financial Activity Detection
+Team 09  09:48-17:58  U.S. Air Travel Connectivity and Hub Closures
+Team 10  20:51-28:21  Bridge Games in Steam Interest Communities
+Team 12  29:55-37:06  Dependence and Resilience in an Email Network
+Team 13  38:13-44:52  Global Submarine Cable Network Resilience
+Team 14  45:28-53:36  Cascading Vulnerability in Software Dependencies
+Team 15  54:24-63:34  Internet Resilience Under Valley-Free Routing
+Team 17  64:32-72:27  Evaluating LLM Reasoning Through DAG Structures
+Team 18  73:00-81:27  Emergent Collaboration in Networks of LLM Agents
+
+==============================================================================
+TEAM 08 | Suspicious Financial Activity Detection
+00:00.000-08:33.376
+
+[00:00.317-00:12.186] Mira Xiao: Okay. Hi guys, we are teammates, and for this project, we are motivated by the fact that individual transactions may not fully capture relationships or multiple
+[00:12.537-00:22.467] Mira Xiao: your accounts, and prior research also highlights the importance of temporal and network information in money laundering detection. So, here we want to ask.
+[00:22.467-00:34.827] Mira Xiao: How network structures differ between normal and non-enabled transactions, and how this difference changes across time windows. And with network features provide additional predictive value.
+[00:35.917-00:40.417] Mira Xiao: Here is our overall research approach, and in Milestone 1.
+[00:40.527-00:54.127] Mira Xiao: We finished, data processing plus historical activity feature extraction. And in milestone 2, we examined three research questions on structure, sensitivity, and predictive performance evaluation.
+[00:54.417-01:05.406] Mira Xiao: In milestone 1, we identify two key findings, and Milestone 2 also building, built on that findings, and we use separate brain and tail analysis.
+[01:05.767-01:06.547] Room 227: Before it's.
+[01:06.547-01:25.417] Mira Xiao: That's question one. We begin with structure. Main period is too large to rate account by account, so I visualize it, in commute level, till it's small enough to show every account on the right. To understand this graph, we need to look at where connection occurs.
+[01:25.727-01:30.707] Mira Xiao: And whether transactions stay within a community or cross its boundaries.
+[01:30.937-01:47.346] Mira Xiao: Here is the daily community interactions in the main period. The first two days accounts for over a half of course community transfers, and cross-community activity, therefore, has a stronger early concentration than all activity.
+[01:47.607-01:52.196] Mira Xiao: And here is the daily account activities in the TO period.
+[01:53.437-02:17.206] Mira Xiao: Then, we look into the main period. For boundary crossing, we can see that label transfer across communities much more often than every… on every day, as a big ratio gap shown on the right. So, boundary crossing provides the most consistent label construct here, and it suggests that the position of the transaction relative
+[02:17.207-02:25.736] Mira Xiao: To the… relative to its Community boundaries may provide useful information beyond whether its accounts are connected.
+[02:26.047-02:40.076] Mira Xiao: On the other hand, only 3 label transfers have a prior reverse tie, and it's too few to support a stable daily pattern, thus providing weaker evidence of a consistent label distinction here.
+[02:40.297-02:56.756] Mira Xiao: A static triangles record that a connection exists somewhere in the whole period, but with only preceding 24 hours may not form a qualified two-hop return. This example shows that how a static cycle can feel.
+[02:57.177-03:05.217] Mira Xiao: And for the final comparison, both periods use a whole SH accounts graph and the same history rule. Together.
+[03:05.387-03:17.977] Mira Xiao: All the results shown here indicate that the conclusions depend on network scope and observation time window, which motivates the window sensitivity analysis in the following research question.
+[03:21.217-03:36.337] Speaker 2 (DH 1211): Building on research question 1, we examine how structural differences change across observation windows. Using the same set of focal ACH transactions, we compare 1-hour and 24-hour historical networks constructed from all payment formats.
+[03:37.287-03:44.697] Speaker 2 (DH 1211): Our results show that the reverse tide gap becomes about 14 times larger with a 24-hour history.
+[03:44.917-03:46.117] Speaker 2 (DH 1211): Nice!
+[03:47.447-03:52.396] Speaker 2 (DH 1211): After activities, standardization and becomes more consistent across days.
+[03:54.377-03:55.067] Room 227: It's fine.
+[03:55.067-04:04.236] Speaker 2 (DH 1211): Finding suggests that short windows may underestimate the value of network features, while longer histories reveal structural differences beyond
+[04:06.887-04:26.397] Speaker 2 (DH 1211): two HOP returns show much stronger relative enrichment than reverse ties, but cover less than 1% label transactions. This reveals a trade-off between enrichment and coverage, suggesting that these structures may be useful as complementary signals rather than independent detection rules.
+[04:27.887-04:39.607] Speaker 2 (DH 1211): However, not all network metrics show consistent differences. Center of degree differences reverse across payment formats, observation windows after standardization, and time periods.
+[04:40.247-04:44.297] Speaker 2 (DH 1211): In practice, relying on the screen a lot to reflect normal
+[04:44.787-04:48.657] Speaker 2 (DH 1211): While missing suspicious transactions with fewer connections.
+[04:48.857-04:54.197] Speaker 2 (DH 1211): This motivates combining network features with transaction attributes in AML detection.
+[04:54.877-04:56.747] Room 227: In the tailpair.
+[04:56.747-05:12.557] Speaker 2 (DH 1211): the 24-hour reverse time gap remains positive, while the 1-hour gap disappears. This suggests that longer histories may maintain useful structural information, even during sports activity. However, the small sample limits our conclusions.
+[05:13.117-05:19.176] Speaker 2 (DH 1211): It also highlights when network features should be evaluated under different transaction distributions.
+[05:22.247-05:26.716] Speaker 2 (DH 1211): This information improves compassion beyond what we can learn from.
+[05:26.985-05:29.225] Speaker 3 (DH 1211): Reconception and accounts activity.
+[05:32.137-05:38.186] DH 1211: settings. Well, it uses the current transaction Bluetooth and warm up.
+[05:38.657-05:42.587] Speaker 1 (DH 1211): Model P? You keep going, sorry, I'm trying to somehow…
+[05:42.736-05:46.646] Speaker 1 (DH 1211): Model B adds historical activity, because.
+[05:47.177-05:52.577] DH 1211: Earlier transaction… Okay. Early transaction accounts…
+[05:52.585-06:03.955] Speaker 3 (DH 1211): accounts and unique counterparties. And Model C adds features from the previous 24 hours of the network, such as prior transfers between accounts, transfers in the opposite direction, reciprocity, and shorter-term paths.
+[06:05.095-06:19.414] Speaker 3 (DH 1211): So, we train on September 1st through 6th, select score thresholds on the 7s and 8s, and then evaluate on the 9ths and 10ths. Training uses all labeled transactions and a sample of 200,000 normal transactions, because of how much data set is.
+[06:19.415-06:26.794] Speaker 3 (DH 1211): And validation and testing uses all transactions. Each model assigns a score, which lets us rank transactions as alerts.
+[06:27.225-06:46.284] Speaker 3 (DH 1211): So our main ranking metric is average position, which measures how well labeled transactions rank. The model A scores 0.068, which is not that high, and then adding… and then adding account activity raises that to 0.148, and lastly, adding the network features raises it further to 0.174, which is a lot higher than just the plain column.
+[06:46.885-07:02.105] Speaker 3 (DH 1211): So we also look at the top launder alerts on each test day for the effectiveness of each model. So across the two test days, Model A finds 43 labeled transactions, Model B finds 82, and Model C finds 102, like, the most among all three.
+[07:02.105-07:09.415] Speaker 3 (DH 1211): So this shows that the number one model finds far more than the activity model among the same 200 alerts, which shows that it's a lot more effective.
+[07:10.667-07:23.297] Speaker 3 (DH 1211): In conclusion, our project demonstrates that label transfers show different network patterns, a longer history reveals more prior authorization transfers, and adding historical network features improves alert ranking for that transaction and activity.
+[07:23.867-07:31.646] Speaker 3 (DH 1211): So, together, these results support using historical network contacts to rank suspicious transactions and help identify long-rate events.
+[07:32.587-07:43.927] Speaker 3 (DH 1211): So, our work reveals structural differences between normal and long-term labor transactions, and also shows that normal network information have more improvements than just individual transactions and activity features.
+[07:44.047-07:54.407] Speaker 3 (DH 1211): And for the future, we could also compare more observation windows, explore richer network features and models, and also check whether these findings hold on more diverse financial data.
+[07:55.217-08:12.997] Speaker 3 (DH 1211): And for this project, Mira led the network analysis, and I prepared the data and study observation windows, and I was mainly working on evaluating the models. And as a team, we learned that to turn… how to turn financial activity into meaningful network features, prevent temporal leakage, and compare models fairly.
+[08:12.997-08:23.056] Speaker 3 (DH 1211): We also learned to interpret network metrics carefully and then observe patterns, that… and observe network patterns doesn't always improve, detection for longer activities.
+[08:24.147-08:33.376] Speaker 3 (DH 1211): And those are some of the references that we used throughout the research process and during this final, project. Thank you, Angela.
+
+==============================================================================
+TEAM 09 | U.S. Air Travel Connectivity and Hub Closures
+09:48.737-17:58.987
+
+[09:48.737-09:53.436] Speaker 1 (DH 1211): Okay, hello everyone. Today we are going to talk about the U.S.
+[09:53.437-10:00.366] Speaker 4 (DH 1211): their tribal connectivity and our cultures. We read the feedback from Milestone One as we analyze,
+[10:00.367-10:13.547] Speaker 4 (DH 1211): connecting flights from ICN to PIT in Milestone 1, and we found that it is too narrow a topic, so we changed it to, like, U.S. air travel connectivity and hub closures to
+[10:13.547-10:21.457] Speaker 4 (DH 1211): analyze all the airlines in the United States, and also, connecting with the whole East Asia region.
+[10:23.317-10:41.367] Speaker 4 (DH 1211): So, we started with a simple fashion. If your local airport has only a few NOX routes, how much does it depend on the airports you connect through? So, I will show how we build the network, which airports act as a bridges, and what happens when some of these.
+[10:42.202-10:48.962] Speaker 5 (DH 1211): with some of those breaches closed, then they will show which connections actually work on the timetable.
+[10:50.192-10:55.461] Speaker 5 (DH 1211): So, each dot on this map is an airport, so we included a route
+[10:55.572-10:59.181] Speaker 5 (DH 1211): Or if at least 8 sites do in that…
+[10:59.312-11:05.952] Speaker 5 (DH 1211): direction in July. So, Pittsburgh to Chicago and Chicago to Pittsburgh count separately.
+[11:06.122-11:21.182] Speaker 5 (DH 1211): And that gets those 628 airports and 7,495 directed routes. The map shows where those routes are, and the next part shows how unevenly they are distributed.
+[11:21.252-11:28.591] Speaker 5 (DH 1211): So, out degree is the number of different destinations you… can fly to Malista.
+[11:28.762-11:38.772] Speaker 5 (DH 1211): So, to read this bug, pick a number on the horizon to axis, and the higher of the green line tells you what fraction of airports serve at least that many destinations.
+[11:39.032-11:40.992] Speaker 5 (DH 1211): So, Denver is the top.
+[11:41.432-11:54.502] Speaker 5 (DH 1211): on the far right, with 194. The dashed line is a parallel feed, and the observed curve drops below it at the high end, so the feed captures only part of the pattern.
+[11:56.222-12:08.272] Speaker 5 (DH 1211): And on the left, we see more triangles in the rear network than when we rewire it while keeping each airport's number of neighbors fixed. So, on the right.
+[12:08.492-12:21.012] Speaker 5 (DH 1211): The anchor shows why an airport road can differ from its traffic rank. So, it ranks 37th in departure, but 1st in between this, meaning it lies on many, you know.
+[12:21.442-12:34.352] Speaker 5 (DH 1211): the routes that use the fewest flights. So, when we remove anchorage, 18% of Alaska origin hair lose their non-stop or non-stop… oh, non-stop or one-stop fish.
+[12:36.372-12:56.002] Speaker 5 (DH 1211): For the closure experiment, we took the 30 busiest airports and compared two ways of closing 5 of them. So, choosing at random, or choosing the 5 with the highest between this. So, with random closures, about 92% of airports paired cap.
+[12:56.072-13:14.981] Speaker 5 (DH 1211): a non-stop or one route… one-stop route. So we targeted… with targeted closures, only 59% did. So for trips starting at airport with just one to three… one to three non-stop destinations, that fell to 41%.
+[13:15.302-13:22.651] Speaker 5 (DH 1211): So far, we've only asked whether a route exists. The pen will show what happens when we also check the clock.
+[13:22.952-13:23.672] Speaker 5 (DH 1211): Alright.
+[13:23.677-13:43.266] Speaker 4 (DH 1211): So, for this, when we look at the timetable, we can analyze the Pittsburgh to Boise, which is a city, a small city, in Idaho State, on July 13th, and there are no direct flights, so we can see that if we transfer at Mineapolis.
+[13:43.267-13:55.236] Speaker 4 (DH 1211): the total flight time is 5 hours and 21 minutes, while when we… while when we transfer at Salt Lake City, the total flight time is 5 hours, and…
+[13:55.237-14:13.887] Speaker 4 (DH 1211): 23 minutes, which is a bit longer, but if we take the layover time into account, the total time will be much smaller when we transfer at Salt Lake City. And also, as the bar chart shows, like, if we see the total.
+[14:13.887-14:16.386] Speaker 4 (DH 1211): Slice as 100%.
+[14:16.387-14:34.037] Speaker 4 (DH 1211): We can transfer in 1 to 4 hours, in, like, 87% of the flights, we can achieve that. And, like, about 80% we can achieve, like, achieve 1 hour to 4 hours in using the same carrier.
+[14:35.087-14:47.737] Speaker 4 (DH 1211): Right, and also, like, 36.5% of the match pairs had a penalty of at least 30 minutes when wrecked by the flight time low, such as the example of Pittsburgh Tu Bois.
+[14:49.147-14:57.237] Speaker 4 (DH 1211): And also, like, when taking the least HR region into consideration, we find that, there are…
+[14:57.387-15:09.486] Speaker 4 (DH 1211): about half of these pairs depend on only one single US gateway, such as the Foodro FOC one. It only depends on the JFK, and when we remove the
+[15:09.487-15:17.757] Speaker 4 (DH 1211): 5 of the most important hubs in the United States, 30.6% lose all of their one-stop options.
+[15:17.997-15:30.497] Speaker 4 (DH 1211): Yeah, and such as the ASEANSEAN airport that we analyzed before, it has 13 routes, and after the 5 closures, it has, like, 9 routes.
+[15:33.457-15:49.637] Speaker 4 (DH 1211): All right, and for some of our other studies, for January, comparing to July, they almost have the same amount… almost have the same amount of fly-throughs that remain… remain accessible.
+[15:49.637-16:04.226] Speaker 4 (DH 1211): And also, like, considering 7… 45 to 90 minutes layover, it is about 75.6% retained, comparing to 81.3% retained.
+[16:04.227-16:20.917] Speaker 4 (DH 1211): And also, like, if we consider the total flights of each airport, 4, 8, or… or 16, which is a small one, middle one, or a kind of larger one, like, 32.3 retains if…
+[16:20.917-16:24.596] Speaker 4 (DH 1211): Targeted 10 airports are removed, and about
+[16:24.597-16:29.767] Speaker 4 (DH 1211): 43%, for 16 departures, at least.
+[16:29.817-16:31.087] Speaker 4 (DH 1211): And also.
+[16:31.387-16:49.687] Speaker 4 (DH 1211): like, for January, if we plan the 10 targeted… targeted attacks, like, only 40% remains, while if we do random attacks, there are 80… more than 80% remain, which illustrates the power law degree of the airports.
+[16:49.967-17:01.446] Speaker 4 (DH 1211): Okay, so our limitation is that we haven't taken the ticket price and the spices into consideration, so this may need additional data.
+[17:02.097-17:18.037] Speaker 4 (DH 1211): So far, our conclusion is that airports with fuel non-stop routes are especially exposed to disruptions at connecting hubs, and we should prioritize the rerouting for airports that rely on fuel transfer hubs.
+[17:18.037-17:27.477] Speaker 4 (DH 1211): And also, we should use scheduled layovers to compare the time travels spent in transit, such as the Pittsburgh and boys.
+[17:27.477-17:38.217] Speaker 4 (DH 1211): example shown. So, for the future work, we need to use the international schedules, ticket data, and species to model recommendation.
+[17:38.857-17:57.787] Speaker 4 (DH 1211): Okay, right, so for the team contributions duringso, mostly focus on the network construction and culture experiments, and I mostly focus on the timetable matching and the itinerary comparison. Alright, this is our references.
+[17:58.117-17:58.987] Speaker 4 (DH 1211): Thank you.
+
+==============================================================================
+TEAM 10 | Bridge Games in Steam Interest Communities
+20:51.567-28:21.237
+
+[20:51.567-20:56.487] Speaker 1 (DH 1211): Oh, hi everyone. I'm Wang Yi, and we're Tim Chen. Think about, Stardew.
+[20:56.487-20:58.937] Speaker 6 (DH 1211): Everybody, people who really pay.
+[21:04.817-21:05.537] Speaker 5 (DH 1211): Good stuff.
+[21:05.977-21:06.657] Speaker 5 (DH 1211): What?
+[21:09.647-21:11.487] Speaker 5 (DH 1211): Yeah, so what else?
+[21:12.237-21:16.076] Speaker 5 (DH 1211): And I'll project… ask the three questions. First, do you give.
+[21:16.077-21:34.956] Speaker 6 (DH 1211): games that appeal to the same players from distinct communities? Second, which games connect to those communities after we account for popularity? Third, can BrightH games broaden recommendations while maintaining accuracy? In Milestone 1, we used, a way to
+[21:34.957-21:52.356] Speaker 6 (DH 1211): identified communities and, participation coefficient to measure how each game connects them. In Milestone 2, we compared those scores with, shuffle networks and test whether giving bridge into a higher rank improved recommendations.
+[21:54.987-22:05.127] Speaker 6 (DH 1211): And we have covered this part in Milestone 1. First, we project the bipartite graph on the left, and then the same
+[22:05.127-22:19.127] Speaker 6 (DH 1211): players like the games A and B, so we connect those games. Then we compare 3 ways to weight that link and choose a sign, which gives shared reviewers more weight when the games have a smaller audience.
+[22:19.197-22:32.837] Speaker 6 (DH 1211): Then we did a low-win community on the network, and it found 41 communities. Comparing with the 20-shaped neural model, we can conclude that the network has clear communities.
+[22:35.907-22:56.006] Speaker 6 (DH 1211): And then, we derive the participation score, which is the B. Take the stardew body on the left as an example. Orange marks its own community. That's about 20% of its linked weight. And the next three bars are almost as long. Its connections spread, of course.
+[22:56.006-23:00.626] Speaker 6 (DH 1211): Several groups, so it gets a high participation score.
+[23:00.627-23:13.126] Speaker 6 (DH 1211): Now look at, Factorial, the strategy, sandbox, accounts for, for 72%. It has more positive reviews than the start view, but a lower peak.
+[23:13.147-23:22.816] Speaker 6 (DH 1211): Across all the games, though, popularity and peace deal tend to rise together, and that's what we wanted to check in Milestone 2.
+[23:25.157-23:34.677] Speaker 6 (DH 1211): One thing we learned was to first establish what we should compare those four ways for Boom.
+[23:35.027-23:38.757] Speaker 6 (DH 1211): So this is what we passed in M2. So,
+[23:39.117-23:42.586] Speaker 6 (DH 1211): We want to answer two questions, which game connect community beyond?
+[23:42.587-23:54.787] Speaker 7 (DH 1211): what probability predicts, and also, can Bright Scam ordinance the top 10 without lowering the record? To do so, we, we conduct two, tests, which is the shuffle test and the recommendation test.
+[23:55.997-24:15.606] Speaker 7 (DH 1211): So for each shuffle, every user keeps the same number of positive reviews, and every game keeps the same number of reviewers. So we swapped who reviewed what, and reviewed the network. On the left, the real community scores about 0.45 for the modularity. All 20 shuffles, are at around 0.2.
+[24:15.607-24:23.927] Speaker 7 (DH 1211): Then, let's look at the distribution of P-scores, of the GAMs in both networks, in the right. So in the…
+[24:24.057-24:31.806] Speaker 7 (DH 1211): In the real network, most games are separated into two clusters. The game with lower P, and the games with,
+[24:31.967-24:34.207] Speaker 7 (DH 1211): And the bridge is GANS.
+[24:35.327-24:49.987] Speaker 7 (DH 1211): So preliminarily, we classify them as the… Sorry, we classify them as the bridge GAMs and the GAMs within the center of the communities. So, which is the Strawberry Valley and Factorial in the previous slide, respectively.
+[24:50.137-24:57.776] Speaker 7 (DH 1211): So while in the shuffle networks, he has a higher VIN, and there are more games with very high heat. So…
+[24:57.907-25:13.196] Speaker 7 (DH 1211): So, and almost all GAMP have a higher P in shuffle networks compared to their scores in the real network. This is unreasonable, as once we shuffle the network, GAMP are more likely to share reviewers with their GAMs across several communities.
+[25:13.987-25:33.756] Speaker 7 (DH 1211): So, looking at the distribution of delta P, we can see that the popularity alone can't tell us about the bridge games. For example, look at the return of the Aubra Deans at the top. Only 20, 27 players in our sample gave it, positive reviews, but, bridge scores
+[25:33.757-25:42.617] Speaker 7 (DH 1211): business on shuffle average, by the widest margin. Then let's compare the Stardew Valley and Health Immortals,
+[25:42.637-25:46.926] Speaker 7 (DH 1211): They have exactly the same number of positive reviewers, but,
+[25:47.517-25:55.306] Speaker 7 (DH 1211): But Stardew's score about, where the shuffle predicted, while on top of Immortal's connections were much more concentrated.
+[25:58.937-26:13.506] Speaker 7 (DH 1211): Then, we want to see… see that whether those games of which games help us recommend something different. For each player, we kept the same candidates and changed how we ranked them, and obtained the required attempt using the reveal data in the test set.
+[26:13.537-26:26.747] Speaker 7 (DH 1211): So, we can see that for both baselines, the similarity, the simulatic only, and the, similar plus, popularity, adding BH score to them would,
+[26:26.807-26:41.067] Speaker 7 (DH 1211): increase the community coverage. Recall the record dropped, slightly in our test, but we believe that the slight drop in the record is not significant, as the confidence intervals still, include the zero.
+[26:41.747-26:46.466] Speaker 7 (DH 1211): So we can't confidently say that adding a bridge score lowered the recall.
+[26:47.827-26:51.897] Speaker 7 (DH 1211): So, in conclusion, shared reviewers review,
+[26:52.497-26:59.156] Speaker 7 (DH 1211): Clear, clear communities, and even, again, with small audience, could connect several of them.
+[26:59.467-27:13.487] Speaker 7 (DH 1211): So in the recommendation task, we gave bridge and a boost, and it would board in the recommendation systems with a small and uncertain drop in the recall, although I think the drop wasn't statistically significant.
+[27:13.527-27:32.727] Speaker 7 (DH 1211): So for the future work, we believe that this can be useful in recommendation systems that want the user to explore games that last, into a new community while not hurting the recall. For example, the discovery queue system in the, in Steam. So we may also want to validate this connection in
+[27:32.727-27:38.137] Speaker 7 (DH 1211): A larger data set with the negative reviews also taken into consideration.
+[27:38.897-27:52.206] Speaker 6 (DH 1211): And for, one thing we learned was to first, was to first establish what we should compare the sport with, and for bridge sports, we shuffled, we shuffled a good review, and…
+[27:52.207-27:59.256] Speaker 6 (DH 1211): While keeping the review counts fixed, which showed us what to expect for a game and weighs the same popularity.
+[27:59.257-28:19.976] Speaker 6 (DH 1211): For the recommendations, a recall of around 6% sounded low at first, but on the same candidate pool, our ranking did the better than random, and even a perfect ranking has a ceiling at around 30%. Those comparisons, helps us understand what 6% actually means.
+[28:20.157-28:21.237] Speaker 6 (DH 1211): Thank you, guys.
+
+==============================================================================
+TEAM 12 | Dependence and Resilience in an Email Network
+29:55.807-37:06.852
+
+[29:55.807-30:02.817] Speaker 8 (DH 1211): I'm Jenny, and this is Bruce. Our project is who designs the departments.
+[30:03.097-30:11.116] Speaker 9 (DH 1211): Like, imagine halfway throughout your project, the person who coordinates with other department leaves, and who does the handoff.
+[30:11.317-30:20.937] Speaker 9 (DH 1211): We use, email and work to find key contacts and see if we should survive and test when, where the backup contest could help.
+[30:27.187-30:40.547] Speaker 9 (DH 1211): Our prior… our prior work mainly through Albert and colleagues who compare the random targeted nose removal, and in class used the female network, to see how closely they catch it mutates.
+[30:40.547-30:42.406] Speaker 10 (DH 1211): mesh, for more department.
+[30:42.677-30:46.206] Speaker 10 (DH 1211): all departments. And we kind of…
+[30:46.207-30:48.547] Speaker 1 (DH 1211): Closer to the microphone.
+[30:51.027-30:53.407] Speaker 9 (DH 1211): And we kind of,
+[30:53.657-31:04.446] Speaker 9 (DH 1211): We brought these ideas together and analyze whether the groups we find in the email could help us, to choose where to add the backup, perhaps.
+[31:11.337-31:16.796] Speaker 9 (DH 1211): And… Our main approach includes,
+[31:16.907-31:32.427] Speaker 9 (DH 1211): four steps, and we study 1,05 members across 42 departments, and a directed age means one member emailed another at least once. First, we, for each, other department pair, we find the person from being the…
+[31:32.427-31:44.716] Speaker 9 (DH 1211): most directized, and then we developed the email communities, which, use within our region to fight groups from email types, then we compare these groups with the formal departments.
+[31:44.827-31:51.827] Speaker 9 (DH 1211): And then we ran the links by department, and then we will move things across email communities to,
+[31:51.957-31:59.417] Speaker 9 (DH 1211): Finally, we add the same number of links before, removing the same people that we check regularly through May.
+[32:16.287-32:29.616] Speaker 9 (DH 1211): The heat map shows the department membership and the email communities. Each row indicates a form of department, and each row indicates a detected community. And the brighter cell means
+[32:29.617-32:38.977] Speaker 9 (DH 1211): A large share of the DFACT community are within the same department. So, about 40 of the cross-department may not stay, within the same.
+[32:39.137-32:43.197] Speaker 9 (DH 1211): email community, and some staff in different departments already share a
+[32:43.427-32:57.337] Speaker 9 (DH 1211): In one case, after one contact left or 8 direct times from the primary 24 to 35 period, so the same, employee pairs could still reach, each other.
+[32:57.337-33:08.627] Speaker 9 (DH 1211): So, this indicates that there are possible other routes in the QBL network. So, next course will test whether the proposed contests create a second route through the different…
+[33:11.697-33:13.737] Speaker 9 (DH 1211): Yeah, so, I'm going to talk about.
+[33:13.737-33:15.986] Speaker 1 (DH 1211): the purse. So, as Shannon.
+[33:15.992-33:20.862] Speaker 4 (DH 1211): that I've said. So, before the key context departure, we have, in total, 52 per.
+[33:20.862-33:32.941] Speaker 11 (DH 1211): that has connections, but after departures, we also see that the results remain 52, which is unchanged. So, this raises a question, is there any alternate,
+[33:32.942-33:55.921] Speaker 11 (DH 1211): links between the same pairs, so we check whether, those, pairs have independent routes. So the result shows that before key contacts, before the removal… removal of key contacts, originally, there are 26, pairs with, two independent routes, and after the removal, the… this number reduced to 13
+[33:55.982-33:57.471] Speaker 11 (DH 1211): pairs.
+[34:01.842-34:26.551] Speaker 11 (DH 1211): So, we want to… because we're… as you can see, we're looking at, actually, the from department 24 to 35, so we want to make sure that this is not an isolated case. We want to see how this perform in the whole network. So we actually tested in the total for the 672 cases, and we found out that after the T-counter removal, there are 61 pairs that actually,
+[34:26.802-34:29.771] Speaker 11 (DH 1211): have their, independent wealth reduced.
+[34:29.862-34:46.922] Speaker 11 (DH 1211): And one thing I want to point out is that in those 61 pairs, actually 54% of them still remain reachable between, between the two employees, which means that, reachability is probably not a really good indication for
+[34:47.472-34:49.722] Speaker 11 (DH 1211): Or, for such a scenario.
+[34:50.252-35:01.021] Speaker 11 (DH 1211): And one thing is that for the cases we're looking at, from Department 24 to 35, we actually lost about 50% of its backup coverage, and that's the largest drop we have observed.
+[35:04.092-35:22.431] Speaker 11 (DH 1211): So, we want, one thing we want to try is that we want to add 10 new, contacts. This is, like, adding, adding 10, so under, under limited budget, we'll add contacts in the current network to see whether this can help improve the backup, backup coverage. So, we have,
+[35:22.852-35:42.532] Speaker 11 (DH 1211): three different methods, the department ranking, the community ranking, the randomness additions. One thing you notice is that all those methods are actually, performing under the whole network, which means that, for example, if we add in 10 new contacts, it does not necessarily mean that we add all 10 contacts inside the department 24 to 35.
+[35:42.532-35:54.602] Speaker 11 (DH 1211): In fact, after we add those 10 contacts, we found out that actually only one link for both department ranking and community rankings are added, between department 24 to 35.
+[35:54.602-35:56.852] Speaker 11 (DH 1211): And one thing you can see is that
+[35:56.852-36:02.342] Speaker 11 (DH 1211): No matter what method we choose for department ranking and the community ranking, the…
+[36:02.462-36:16.261] Speaker 11 (DH 1211): link stays unchanged, which means that this does not affect anything if we add 10 more new candidates for this. So, all auditions use the same candidate pool, and random values are links over the results of existing links.
+[36:19.692-36:44.672] Speaker 11 (DH 1211): And one… so the results suggest that the handoff can still look possible after departure, even when it depends on a single intermediary, and come independent routes when evaluating backup contacts. One limitation for our current work is that, actually, in our current network, we don't have anything but directions, so we don't have, like, timing or volume data. If we have that, then maybe the way we evaluate importance of certain
+[36:44.672-36:49.732] Speaker 11 (DH 1211): A certain employee or certain contacts can be changed, and we can add more ways to evaluate the whole network.
+[36:50.082-37:00.332] Speaker 11 (DH 1211): So, in this case, Jennings, responsible for the communities, cases, connect to rankings, and I'm responsible for removal trials and independent pathways, and…
+[37:00.512-37:06.852] Speaker 11 (DH 1211): Another important thing we also learned is that connectivity metrics actually change the conclusion, and thank you, that's all.
+
+==============================================================================
+TEAM 13 | Global Submarine Cable Network Resilience
+38:13.997-44:52.516
+
+[38:13.997-38:23.057] Speaker 8 (DH 1211): So… Almost all international internet traffic travels, through about 500 undersea cables.
+[38:23.227-38:25.196] Speaker 12 (DH 1211): These cables regularly break.
+[38:25.387-38:35.707] Speaker 12 (DH 1211): From ship anchors, earthquakes, and sometimes deliberate damage. For example, in 2024, cables cut in the Red Sea forced traffic between Europe and Asia onto much longer routes.
+[38:35.907-38:43.827] Speaker 12 (DH 1211): So our question is, which failures actually break global connectivity, and which ones the network can absorb? To answer that, we had four tasks.
+[38:43.927-39:00.537] Speaker 12 (DH 1211): First, find the landing points that matter most. Second, compare random failures with targeted attacks. Third, test what happens when a whole region fails at a checkpoint, like the Red Sea. And fourth, check how much land connections between stations change our conclusions.
+[39:03.497-39:20.476] Speaker 12 (DH 1211): Two studies, from our references are closest to our work. The first built a global cable network, scored each country's vulnerability by how much bandwidth it keeps after cables fall. They found that less developed regions have much less redundancy. They measure capacity per country, whereas we measure how the network structure breaks apart.
+[39:20.637-39:37.907] Speaker 12 (DH 1211): The second paper used the same telegeography data to study China's cable network. They found it holds up well against random failures, was much weaker against targeted attacks. We extend this to the whole global network. We ask which kind of targeting does the most damage, and we add land links, cable cuts, and regional checkpoints.
+[39:39.497-39:50.767] Speaker 12 (DH 1211): Our data comes from the Open Undersea Cable Map, which is Telegeography's data from 2022. It has 456 cables in service, and about 1,250 landing points where cables come ashore.
+[39:50.987-40:04.656] Speaker 12 (DH 1211): We built three networks. In the first, each landing point is a node, the two landing points are linked if they share a table. The second adds inferred land links between landing points in the same country, since rail stations are connected by fiber over land.
+[40:04.767-40:09.847] Speaker 12 (DH 1211): The third zooms out to the country level, 178 countries linked if they share a cable.
+[40:10.327-40:25.947] Speaker 12 (DH 1211): Then we broke them. We removed landing points, cables, or countries, either randomly or by targeting the most connected or most central ones first. We also cut every cable passing through the Red Sea, the Strait of Malacca, or both. To measure damage, we tracked how much of the network stays connected.
+[40:26.157-40:38.036] Speaker 12 (DH 1211): Two of our key assumptions, we made are that we don't know the order of stations along a cable, so we link every station on a cable to every other one. And then we use no capacity data, so every link counts equally.
+[40:41.187-40:47.416] Speaker 12 (DH 1211): So, as for our results, the most important stations are not necessarily the biggest or the busiest, but the ones that are.
+[40:47.417-41:01.247] Speaker 13 (DH 1211): cutting bottlenecks, so that would be to us in Singapore, Porta, Lesa in Brazil, and Denmark in France. These have the highest betweenness centrality, making them very important. Another example of this is El Segundo in California. It has
+[41:01.457-41:05.717] Speaker 13 (DH 1211): Four neighbors, but around 10% of all the shortest paths pass through it.
+[41:05.837-41:24.517] Speaker 13 (DH 1211): On the other hand, hubs like Jeddah and Mumbai don't even make, like, the top 10 in terms of betweenness centrality, and they have… because they have plenty of alternative routes, so losing one connection doesn't necessarily disrupt the rest of the network. So the takeaway here is that we should, like, pay attention to these bridge stations, and not just the largest hubs.
+[41:25.837-41:30.327] Speaker 13 (DH 1211): Next, we looked at how the network responds to different types of failures.
+[41:30.447-41:47.417] Speaker 13 (DH 1211): So, with random failures, you could represent things like accidental cable damage or local outages, and the network is actually pretty resilient in this case. Even after removing 80 random stations, most of the network is still connected, and it takes close to 300 removals to cut the largest connected component in half.
+[41:47.757-41:58.556] Speaker 13 (DH 1211): When we specifically target stations with the highest betweenness, the results are very different, and you can cut the network in half after just 91 removals, which is about 3 times faster than random failures.
+[41:58.857-42:11.567] Speaker 13 (DH 1211): Targeting stations by degree isn't the most damaging attack, and this reinforces, like, the data that we saw in the previous slide, that having a lot of connections doesn't really… doesn't necessarily mean a station is critical.
+[42:11.767-42:26.047] Speaker 13 (DH 1211): And what we've added since last time is testing what happens when we add land connections within countries, and this makes the network more resilient because it creates alternative routes. For example, California can reach Florida without having to route through Chile.
+[42:26.137-42:32.317] Speaker 13 (DH 1211): And even with these additional connections, between this remains the most effective way to scrub the network.
+[42:34.667-42:44.837] Speaker 13 (DH 1211): We also wanted to look at specific geographic choke points, so we tested what happens when we remove all cables passing through the Red Sea, the Strait of Malacca, and both at the same time.
+[42:44.977-42:49.366] Speaker 13 (DH 1211): When we include land connections, the overall connectivity barely changes.
+[42:49.587-43:00.887] Speaker 13 (DH 1211): The network stays almost entirely connected, but that doesn't mean there aren't… there isn't significant damage. When we look specifically at routes between Europe and Asia, the average path length
+[43:01.017-43:06.886] Speaker 13 (DH 1211): Increases from around 4 and a half to… hops to as many as 8, 9, or even 11 hops.
+[43:07.047-43:11.927] Speaker 13 (DH 1211): This is similar to what we've seen in, like, real life with cable disruptions in the Red Sea.
+[43:12.227-43:17.176] Speaker 13 (DH 1211): So, like, the internet doesn't go down completely, but the traffic takes a much longer alternative route.
+[43:17.597-43:27.746] Speaker 13 (DH 1211): Looking at whether two locations are still connected isn't, like, the only information that matters. You also have to, like, consider how much harder it becomes to get between them. Oops.
+[43:28.987-43:40.046] Speaker 13 (DH 1211): And our main finding is that not all failures affect the network in the same way. The random failures are generally manageable, because the network has a lot of redundancy, but there's
+[43:40.207-43:53.837] Speaker 13 (DH 1211): Two areas that we might need to pay much more attention to, which are the critical gateway landing points, which can disrupt connections between regions and geographic checkpoints, and can force traffic onto much larger routes.
+[43:54.007-44:04.587] Speaker 13 (DH 1211): Our goal was to identify which failures actually threaten, like, the global connectivity, rather than just looking at how many outages occurred. And from a practical standpoint, this means that
+[44:04.587-44:15.687] Speaker 13 (DH 1211): Improving redundancy around critical bridge stations and corridors like the Red Sea and Strait of Malacca could also be more valuable than simply adding capacity to the largest hubs.
+[44:20.527-44:36.547] Speaker 12 (DH 1211): Alright, and I did our second network with land links in the choke point study, and then I worked on the first network with known failure simulations. Some of the lessons we learned, are that without land links, we overstated fragility. Most single points of failure disappeared once land links were added.
+[44:38.307-44:49.077] Speaker 12 (DH 1211): And then Egypt ranks low on centrality, which sits on a rail checkpoint. Only the regional experiment, which uses physical cable routes, capture that risk. So topology doesn't always match actual geography.
+[44:51.307-44:52.516] Speaker 12 (DH 1211): Alright, thank you.
+
+==============================================================================
+TEAM 14 | Cascading Vulnerability in Software Dependencies
+45:28.437-53:36.817
+
+[45:28.437-45:35.466] Speaker 1 (DH 1211): Hi everyone, I'm Matthew Kui, and today I'll be presenting my project on modeling cascading vulnerability propagation.
+[45:35.467-45:38.777] Speaker 14 (DH 1211): and open source software dependency networks.
+[45:39.457-45:43.056] Speaker 14 (DH 1211): Especially in the Python and JavaScript communities.
+[45:43.217-45:48.546] Speaker 14 (DH 1211): Modern software is usually assembled from dozens of third-party open-source packages.
+[45:48.687-46:01.326] Speaker 14 (DH 1211): Many of these packages depend on other packages, so a vulnerability in a low-level utility like URLIF3 can quietly infect any project that depends on it or its dependents.
+[46:02.037-46:13.146] Speaker 14 (DH 1211): This leads into our core research questions. For the JavaScript and Python communities, first, are bottlenecks with high-betweenness more or less critical than high-degree hubs?
+[46:13.417-46:32.087] Speaker 14 (DH 1211): How large is the worst-case blast radius, or cascade size, when the top, say, 100 packages are compromised? And if we can monitor K packages to catch vulnerabilities, which centrality metric, like betweenness or degree centrality.
+[46:32.087-46:38.657] Speaker 14 (DH 1211): would minimize the cascade size. I'll cover the assumptions at the end with the limitations of this study.
+[46:39.187-46:55.086] Speaker 14 (DH 1211): So our project builds on these foundational network papers. I've also put them in the final reference slide for Dr. Yeagan and the 0-2 people who are both interested in the topic, and are drop-dead busy with finals.
+[46:55.837-47:08.566] Speaker 14 (DH 1211): Okay, so we gathered active latest release, graphs of PyPI and NPM, the Node Package Manager, from Google's depths.dev database. What do they look like?
+[47:09.217-47:27.517] Speaker 14 (DH 1211): Topologically, they're structurally similar, besides the size difference, and PM's a lot larger. Both have giant components spanning over 95% of the network, and extremely dense local clustering compared to an Erdos Reni graph.
+[47:27.577-47:31.227] Speaker 14 (DH 1211): They follow scale-free in-degree distributions.
+[47:31.707-47:41.186] Speaker 14 (DH 1211): Regarding their centrality, we can separate the critical packages into two distinct roles. Foundational hub and,
+[47:41.497-47:46.326] Speaker 14 (DH 1211): and, intermediate connector. So,
+[47:46.617-48:00.917] Speaker 14 (DH 1211): hubs like NumPy and TSLib, you can see those there, there have very high, in-degree, but, no between-ness, and the connectors, like, PyForge.
+[48:01.267-48:09.667] Speaker 14 (DH 1211): And, ES Abstract will have high between us because they bridge these software layers.
+[48:10.757-48:17.117] Speaker 14 (DH 1211): This leads into our first and simplest question. Are the bottlenecks more or less critical than the hubs?
+[48:17.457-48:34.497] Speaker 14 (DH 1211): For NPM, we can say that the high degree hubs are more critical than connector packages on the surface. We have to remove 50% more bottlenecks than hubs in order to reduce the connectivity to below, say, 0.05.
+[48:34.887-48:53.956] Speaker 14 (DH 1211): we can't really do this for the Python ecosystem, because it's a lot flatter. Only about 1,000 out of the 520,000 Python packages have any betweenness at all, so even if we target every single connector package, that won't cause structural collapse in the network.
+[48:54.527-49:04.937] Speaker 14 (DH 1211): Pretty simple stuff, not all that realistic. Packages usually don't get deleted without a trace. So let's move on to the interesting part. What happens when a package is compromised?
+[49:05.097-49:13.287] Speaker 14 (DH 1211): So, we'll simulate a simple contagion spread with, breadth-first traversals over
+[49:13.367-49:21.747] Speaker 14 (DH 1211): The… over the graph, starting with each of the top 100 connectors and syncs, the hubs, in each registry.
+[49:21.797-49:34.697] Speaker 14 (DH 1211): Even though PIPI and NPM have similar topologies, their development cultures have… their development cultures create different contagion dynamics.
+[49:35.127-49:46.897] Speaker 14 (DH 1211): In Python, libraries tend to be self-contained. In JavaScript, developers often rely on micro-packages, which do one small task, like checking if a number is even.
+[49:47.427-49:52.176] Speaker 14 (DH 1211): With NPM, these dependencies can end up dozens of layers deep.
+[49:53.607-50:00.217] Speaker 14 (DH 1211): So here's the worst case scenario. If one of the top 100 NPM packages is compromised.
+[50:00.577-50:07.316] Speaker 14 (DH 1211): The average blast radius reaches up to 40% of the network. With Python, it's only 5%.
+[50:07.467-50:18.057] Speaker 14 (DH 1211): So, NPM's just more vulnerable. We take out 140% of all the 8 million packages in the JavaScript registry just collapsed, right?
+[50:18.317-50:30.517] Speaker 14 (DH 1211): Well, that's the worst case scenario. On average, the median developer waits three and a half months before updating their package's vulnerabilities, which is plenty of time for the developer.
+[50:30.977-50:34.307] Speaker 14 (DH 1211): The packages developer to patch.
+[50:34.637-50:44.737] Speaker 14 (DH 1211): Let's be generous and say it takes a full month to patch, and that 25% of the developers update their requirements in that same month, so a 25% chance of transmission.
+[50:45.297-51:01.857] Speaker 14 (DH 1211): On average, that cuts the cascade size down by 88% in PyPI, and over 97% in NPM, so, bringing the blast radius to only 1% of the network size.
+[51:02.427-51:14.806] Speaker 14 (DH 1211): So, by virtue of laziness, that deep dependency nesting that makes the JavaScript network vulnerable in the worst-case scenario hardens it against a realistic contagion.
+[51:15.747-51:23.986] Speaker 14 (DH 1211): Now, our final question. As a defender, what's the best strategy for auditing K packages to shrink the cascade size to the absolute minimum?
+[51:24.147-51:34.307] Speaker 14 (DH 1211): We tested primarily in-degree and between-ness with Google's PageRank centrality algorithm and poorness thrown in for fun. And,
+[51:34.427-51:45.327] Speaker 14 (DH 1211): While high-betweenness nodes might be ineffective for attackers to target, they are invaluable for defenders to protect, especially in NPM, JavaScript.
+[51:45.537-51:56.907] Speaker 14 (DH 1211): Protecting just the top 10 Betweenness NPM packages, such as Browserify and ES Abstracts, cuts the worst-case cascade size by 89%,
+[51:56.907-52:05.566] Speaker 14 (DH 1211): Auditing the top most downloaded libraries, reduces the blast radius by only about 3%.
+[52:06.087-52:22.887] Speaker 14 (DH 1211): In PyPI, the tweenness is the only metric that reduces the blast radius with a budget of 50 to 250 packages, although the protecting the hubs catches up once K is greater than or equal to 500.
+[52:24.027-52:35.287] Speaker 14 (DH 1211): To wrap up, because our model analyzes a static release snapshot with unweighted edges, it captures a worst-case structural upper bound of the blast radius.
+[52:35.327-52:48.286] Speaker 14 (DH 1211): NPMs is proportionally larger than PiPI. But in practice, because downstream developers tend to lag a median of 3.5 months behind the releases.
+[52:48.447-52:53.346] Speaker 14 (DH 1211): And most never even invoke the specific vulnerable function.
+[52:53.797-53:09.436] Speaker 14 (DH 1211): Real-world cascades are a lot less dangerous. And while attackers will generally target high-degree hubs for compromising, defenders should prioritize the high between the structural connectors instead of raw download accounts.
+[53:10.547-53:21.087] Speaker 14 (DH 1211): All dependency data was sourced from Google's public devs.dev dataset, and our theoretical framing builds on these classic network-sized papers.
+[53:22.447-53:29.866] Speaker 14 (DH 1211): For future work, we might use the historical snapshots instead of the latest ones, maybe measure the update lag.
+[53:30.017-53:36.817] Speaker 14 (DH 1211): Also, I learned firsthand that you cannot use a simple adjacent screen C matrix. That was my fault. Thank you.
+
+==============================================================================
+TEAM 15 | Internet Resilience Under Valley-Free Routing
+54:24.897-63:34.887
+
+[54:24.897-54:31.637] Speaker 1 (DH 1211): So our project looks at, how robust the internet really is when traffic has to follow valley-free rules.
+[54:32.097-54:42.917] Speaker 15 (DH 1211): So the internet is made up of about 80,000 autonomous systems, or ASEs. Each AS node is basically one network, so it's like a university or a company like Comcast.
+[54:43.057-54:49.297] Speaker 15 (DH 1211): The edges are the business links between them, coming in two types, being customer to buyer, or peer-to-peer.
+[54:49.297-55:03.607] Speaker 15 (DH 1211): So, prior work on internet robustness shows that networks like this survive random attacks very well, but very quickly under targeted attacks, but these rules… these experiments ignore routing rules. And Dolov et al. in 2006,
+[55:03.757-55:08.566] Speaker 15 (DH 1211): Found that, adding these rules makes targeted attacks,
+[55:09.297-55:24.017] Speaker 15 (DH 1211): using static degree, attacks much more damaging. So the Valley Free Rule, says that no paths can go at most up through customer-to-provider paths across one peer-to-peer edge, and then down the customer-to-provider path.
+[55:24.067-55:31.736] Speaker 15 (DH 1211): We don't simulate BGP routing, so as long as any value-free path exists, we count those as connected.
+[55:31.957-55:44.587] Speaker 15 (DH 1211): So we wanted to find out 3 main things. Does ignoring, writing rules overstate how robust the internet is? How do different attacks affect the network? And then, which fixes or added links help increase robustness the most?
+[55:45.777-55:59.266] Speaker 15 (DH 1211): So, for our data set, we use CADIS AS relationship data with yearly snapshots from 2004 to 2026. For our experiments, only transit nodes, or ones with customers, can fail. And then…
+[55:59.817-56:07.486] Speaker 15 (DH 1211): For, connectivity, we measured using 500 randomly sampled stub nodes as our measure of robustness.
+[56:08.107-56:09.147] Speaker 15 (DH 1211): So…
+[56:09.337-56:26.157] Speaker 15 (DH 1211): For attack methods, we remove nodes in 5 different ways, based on random failure, based on static degree, and then based on adaptive degree, which re-ranks the nodes by degree after each removal, between the centrality, and then customer cone, which is a measure of how many customers are underneath it.
+[56:26.697-56:27.717] Speaker 15 (DH 1211): So…
+[56:28.807-56:39.926] Speaker 15 (DH 1211): Using the, looking at this 2026 graph, we can see that random failures barely affect, the network, even at our 5% stress test, regardless of routing rules.
+[56:39.927-56:58.787] Speaker 15 (DH 1211): But under degree-based attacks, ignoring routing rules, makes the internet look much more robust than it actually is, as you can see comparing the graphs pretty clearly. We also measured the critical point at 4.2% with routing rules and 33% without under degree-based attack… under adaptive degree-based attacks.
+[56:58.867-57:02.057] Speaker 15 (DH 1211): And then for the other, attack methods.
+[57:02.417-57:13.607] Speaker 15 (DH 1211): Under value-free routing and a realistic attack range of 0.1 to 1%, we see that between centrality and customer cone are consistently more damaging, or clearly more damaging than adapted degree.
+[57:13.997-57:25.947] Speaker 15 (DH 1211): So, across the years, we see that RAM failures, at 1%, leave about 99% of pairs connected, regardless of routing rules, pretty much.
+[57:26.197-57:35.637] Speaker 15 (DH 1211): But under a 1% adapted degree-based attack, the number of pairs connected increases by about 30 points over the years, with,
+[57:35.947-57:42.017] Speaker 15 (DH 1211): Valley-free routing, no value-free routing, consistently overstating robustness by 1,015 points.
+[57:42.617-57:45.547] Speaker 15 (DH 1211): So we found that,
+[57:46.016-58:00.406] Speaker 15 (DH 1211): there's basically two categories in which nodes lose each other. Those are access loss, when an endpoint loses every provider that it has, and then core loss, when both endpoints still have their providers, but there's still no valid path between them.
+[58:00.407-58:10.436] Speaker 15 (DH 1211): We see that access loss is consistently much larger, so that tells us that our fixes should likely go closer to the endpoints when we explore, node additions.
+[58:11.457-58:12.797] Speaker 15 (DH 1211): Okay, thanks.
+[58:13.027-58:25.277] Speaker 15 (DH 1211): So, to answer our third goal, which fix helped the most, we compared four ways to add 500 links under a 1% degree attack, and they're random… random WorkVearing, random Woming.
+[58:25.277-58:34.216] Speaker 16 (DH 1211): And, gritty peer ring, which, simulates the attack, and iteratively adds, whichever, peer link reconnects the most pairs.
+[58:34.437-58:50.247] Speaker 16 (DH 1211): So on the left, you can see the guided method very help, and even the greedy peering, dropped to about 1% in 2026, you know, since the four hearings cannot fix, the edge access loss.
+[58:50.587-58:59.846] Speaker 16 (DH 1211): And on the right, given single provider, starts a top 20 hub, backup, it gave almost zero.
+[58:59.877-59:10.897] Speaker 16 (DH 1211): Unlimited is just zero, while a mid-tier backup, lifts their reachability by 19 points, directly matching our, access loss findings.
+[59:14.297-59:20.107] Speaker 16 (DH 1211): But those fixes were tested only under, degree attacks.
+[59:20.487-59:31.736] Speaker 16 (DH 1211): What if the attacker uses one of the stronger, rankings that we saw earlier, the between-it or, customer call? And, from this table, we can see that the mid-tier backup is
+[59:31.737-59:41.347] Speaker 16 (DH 1211): Probably normally all by the winter. It gains roughly from 17% to 20%, for protected, for protected stuff.
+[59:41.407-59:58.427] Speaker 16 (DH 1211): Though its impact is local. For the top quality health backup, it depends on the attacker. So, it's strong under, customer call, but zero to negative, under 3 words between this.
+[59:58.857-60:12.927] Speaker 16 (DH 1211): And for grid gearing, it also transfers positively under all attacks, only by 1, 2, 3, points, network-wide, since, again, it cannot fix, gearing cannot fix, access loss.
+[60:15.027-60:34.517] Speaker 16 (DH 1211): So, zooming into one person between us, we check two things. So, on the left, the gray bar, removes the same notes as before, the blue bar, lets a typer to rerun after we add links, because the new links can, change the, which notes get, targeted.
+[60:34.827-60:44.637] Speaker 16 (DH 1211): So, we can see from the graph, the top 20 hot backup drops to below zero, while, the mid-tier backup and the gradient improves.
+[60:44.947-61:03.567] Speaker 16 (DH 1211): And on the right, across, 3 placements and, 5, fresh samples, all 15, meteor, runs and, all 30, 3D runs, for re-ramp test, all, are all positive, so this isn't just luck.
+[61:05.287-61:08.596] Speaker 16 (DH 1211): So, green peering works well, but we saw that.
+[61:08.597-61:17.636] Speaker 10 (DH 1211): with 256 added links, that was only added to 26 distinct ACEs, which creates concentrated dependencies, so we created diverse.
+[61:17.637-61:27.076] Speaker 17 (DH 1211): aware grading theory, which still prioritizes restoring connections, but now it penalizes adding to the same basis that's already been added to.
+[61:27.697-61:44.367] Speaker 17 (DH 1211): So with this, that we see before, there were 24 networks, but now there's 45 participating ACEs, and there's also a 37.9% lower peer concentration, endpoint concentration, and yeah, with removing 5 of the highest degree nodes.
+[61:44.367-61:55.966] Speaker 17 (DH 1211): We can see that there's 2.45 times more surviving links, and this comes with a trade-off of only a 0.064 percentage points of initial adaptive retention.
+[61:57.537-61:58.797] Speaker 17 (DH 1211): And then…
+[61:59.067-62:17.087] Speaker 17 (DH 1211): Testing if adding links creates shorter routes, we can see that 100 added peer links restores an average of 4,300 pairs, and it shortens an average of 7,200 previously reachable paths. So it not only restores connections, but it makes routing more efficient.
+[62:18.637-62:33.336] Speaker 17 (DH 1211): With our conclusions, this takes us to first that ignoring routing rules makes the internet look more… 5 to 8 times more robust, and also that targeted attacks are much worse than random failures in this case.
+[62:33.527-62:46.827] Speaker 17 (DH 1211): And additionally, mid-sized backup providers are the best way to… are the best fix. And lastly, that spreading out added links helps the network survive more attacks.
+[62:47.357-63:00.687] Speaker 17 (DH 1211): Our limits in this presentation, where we didn't have real traffic or capacity modeling when we did this, so that would be a part of our feature work, along with having real outage data.
+[63:01.447-63:17.607] Speaker 17 (DH 1211): And in terms of contributions and lessons learned, Alex worked on attacks, critical points, and link additions and backups. We worked on testing fixes across attacks and fresh samples, and I worked on the diversity-aware green peering and routing efficiency.
+[63:17.627-63:24.346] Speaker 17 (DH 1211): And yeah, we learned that the network has a lot of complexities that go a lot further than what you initially see.
+[63:24.447-63:29.827] Speaker 17 (DH 1211): And routing rules, which node fails and where links are added can all change the resilience.
+[63:30.147-63:32.906] Speaker 17 (DH 1211): And these are our citations.
+[63:34.317-63:34.887] DH 1211: Goodbye.
+
+==============================================================================
+TEAM 17 | Evaluating LLM Reasoning Through DAG Structures
+64:32.857-72:27.617
+
+[64:32.857-64:35.986] Speaker 1 (DH 1211): What's up? I'm Aiden, this is Yang.
+[64:36.467-64:37.387] Speaker 16 (DH 1211): an art.
+[64:37.387-64:37.967] Speaker 1 (DH 1211): Property.
+[64:37.967-64:43.127] Speaker 15 (DH 1211): was on evaluating outline reasoning restructures of E&Gs.
+[64:47.137-64:51.306] Speaker 15 (DH 1211): Okay, so we talked about this in our, first presentation, but…
+[64:51.507-64:54.417] Speaker 18 (DH 1211): The foundation of this is you can take
+[64:54.427-65:12.377] Speaker 18 (DH 1211): elementary math school problems and convert them into directed acyclic graphs. And that just gives us a more formal way of analyzing these problems and studying them, especially when it comes to LLMs. So if you have, like, a basic problem, we put the nodes and values
+[65:12.377-65:26.327] Speaker 18 (DH 1211): sorry, the values and variables as the nodes and the edges as operations. And you can make any arbitrarily large, basic math problem using this method. And this is built off of the GSM work we have in our, references.
+[65:27.027-65:28.107] Speaker 18 (DH 1211): So…
+[65:28.157-65:39.606] Speaker 18 (DH 1211): Given this foundation, our central question we're asking is, can we accurately quantify, problem difficulty, so, like, for an LLM, based on
+[65:39.647-65:56.716] Speaker 18 (DH 1211): the topology of these graphs and their, like, network metrics. Doing this will allow us to do a couple things. One is, like, more formally and precisely compare different LLM models and how they reason, so we can gain some insights on that. And also.
+[65:57.337-65:59.206] Speaker 18 (DH 1211): It'll just help us…
+[65:59.407-66:09.107] Speaker 18 (DH 1211): learn what problems… what the need… what problems are more and less difficult, like, what causes these to be difficult for LLMs?
+[66:09.967-66:28.036] Speaker 18 (DH 1211): So, we had some, like, initial hypotheses that we talked about in our first presentation. So, our first one was, the diameter of what we call the core graph, which is the nodes that actually matter for the problem, is going to be relatively predictive of LLM accuracy across most LLMs.
+[66:28.137-66:39.227] Speaker 18 (DH 1211): There's some other metrics that we looked into that our initial guess is they have some predictive power, but it won't be quite as, like, granular as other ones.
+[66:39.397-66:43.317] Speaker 18 (DH 1211): And we might gain some insights from these But…
+[66:43.467-66:58.746] Speaker 18 (DH 1211): we weren't sure exactly how predictive they'd be. And also, different models will have some variations on the absolute accuracy value, but the general predictive power of each metric should be similar across models.
+[66:59.337-67:01.197] Speaker 18 (DH 1211): So,
+[67:01.947-67:17.286] Speaker 18 (DH 1211): this is just for reference, you can skip this one, actually. That was just in case anyone wants to look into the details. So the main steps is we, you know, ask an LLM a word problem that we have the corresponding graph to, we come up with a metric.
+[67:17.477-67:24.496] Speaker 18 (DH 1211): Calculate it, and then get the accuracy, and do this across a bunch of different problems from our dataset.
+[67:24.787-67:26.207] Speaker 18 (DH 1211): That's all.
+[67:26.517-67:37.957] Speaker 18 (DH 1211): So, these are, like, the initial test results. These are actually, like, kind of the failed ones, and the name's gonna show us the interesting results. So, we started with some basic metrics on some basic models.
+[67:38.187-67:47.606] Speaker 18 (DH 1211): if you remember from our first presentation, our… the first metric we tried was the diameter of the core graph, which is also the op count.
+[67:47.897-68:07.077] Speaker 18 (DH 1211): And that gave us some… that was pretty predictive accuracy, so we tried some other things, so, this is the average degree of each node, and as you can see, it did actually have some predictive power for the accuracy of an LLM, but when we looked into it further, it was…
+[68:07.317-68:17.007] Speaker 18 (DH 1211): pretty correlated with this diameter metric anyway. So, it was interesting, but not overly useful beyond what we already had.
+[68:17.407-68:29.136] Speaker 18 (DH 1211): Similar thing, tried a very basic metric just to see, so this is just, like, the max degree, which can be seen as, like, the most reuses of one value. It also had some predictive power, a little bit less.
+[68:29.137-68:40.547] Speaker 18 (DH 1211): But that was also correlated with this diameter metric, so it didn't tell us quite as much. And we also talked a little bit in our first presentation about metametrics, and although we've looked into that.
+[68:40.547-68:55.476] Speaker 18 (DH 1211): This is the insight we got, was that a lot of these metrics are correlated with each other, so building, like, a super metric out of a lot of them will give us much more insight. Now, Yang will show you some of the more interesting results.
+[68:55.482-68:56.222] Speaker 5 (DH 1211): Okay, so,
+[68:56.227-68:56.977] Speaker 4 (DH 1211): You know.
+[68:56.982-69:01.881] Speaker 5 (DH 1211): going, after what, Aiden was saying. So, we found that the…
+[69:01.887-69:07.696] Speaker 4 (DH 1211): Core graph diameter gives us the most indicative of how difficult the problem is for our arms.
+[69:07.697-69:27.246] Speaker 19 (DH 1211): We, tested out 5 different, like, various slides, from 7B all the way to 405B, models, all open source, and we found a very clear trend of a sigmoid relationship between the accuracy and the diameter, which is measured by number of offs, or number of edges.
+[69:28.477-69:39.536] Speaker 19 (DH 1211): Also, besides just, the, besides just the core graph, we also experiment adding some noisy, unnecessary graph to the network to just
+[69:39.537-69:42.887] Speaker 19 (DH 1211): blown it up. But we found that,
+[69:42.887-70:06.446] Speaker 19 (DH 1211): they, too, have a very strong influence on the performance of the LLM. So, as you can see that, all the distractors are labeled in red, while the clear, you know, needed ones are labeled in green. You can see that, as long as we keep adding, like, the noisy, unnecessary things, it will blow up the context length for LLMs, and the accuracy will, generally shift downwards.
+[70:07.487-70:28.327] Speaker 19 (DH 1211): Also, we found that this way of adding the noise can, really hurt the REG model, so REG stands for Retrieval Augmented Generation. It's an alternative way. You use, not the, context, but use a, retrieval to do similarity match, and then compress your, context.
+[70:28.327-70:34.226] Speaker 19 (DH 1211): We found that, RHE model, ties directly, in front of, this type of.
+[70:34.227-70:36.327] Speaker 19 (DH 1211): Noisy graph, problems.
+[70:36.977-70:55.777] Speaker 19 (DH 1211): Also, as explained from our milestone 1, we, explored different ways to, you know, tweak the network structure, so instead of going forward, we can also, you know, remove, we can also obscure the initial, conditions and let the model go backwards in the network.
+[70:55.777-71:04.116] Speaker 19 (DH 1211): So that you will grace the negative of all the, additions, and into subtractions, and all the, multiply it into division.
+[71:04.117-71:08.157] Speaker 19 (DH 1211): We found that the models, generally struggle with, going backwards.
+[71:08.157-71:15.567] Speaker 19 (DH 1211): Then the forward. Yeah, as shown, so the blue is the forward, and the orange is backwards.
+[71:16.467-71:21.926] Speaker 19 (DH 1211): So, yeah, so here's a conclusion. So, we found out, graceful math problems.
+[71:21.967-71:29.776] Speaker 19 (DH 1211): are generally, can be mapped loosely into DHGs. We found that the diameter of the critical core graph
+[71:29.777-71:44.747] Speaker 19 (DH 1211): It's, has this, signal relationship between the accuracy, and, we also found that the, adding noisy, notes or reversing the, the graph structure can significantly hurt the performance. And here are the references.
+[71:45.087-71:54.396] Speaker 19 (DH 1211): So, for the, future work, we, we're thinking about, like, doing… extending the evaluations on even stronger frontier, reasoning models.
+[71:54.447-72:13.727] Speaker 19 (DH 1211): And, we can also generalize beyond the arithmetic, so right now it's only, like, fundamental four operations. We can generalize, across different, generalize it more to, make it more general. And, yeah, we can measure some, interventions, that, that, that may benefit, sending you more.
+[72:14.047-72:26.046] Speaker 19 (DH 1211): Yeah, so the divisional labor is, I work on the model evaluation, I run experiments, Aiden is trying to do analysis, and Shinzo is, trying to write a script for data set challenge.
+[72:26.667-72:27.617] Speaker 19 (DH 1211): Yeah, that's it.
+
+==============================================================================
+TEAM 18 | Emergent Collaboration in Networks of LLM Agents
+73:00.187-81:27.446
+
+[73:00.187-73:03.826] Speaker 14 (DH 1211): Right. Hi, everyone. My name is Hanqing, so today I'll discuss.
+[73:03.832-73:09.471] Speaker 1 (DH 1211): Local even behavior, shaped collective problem solving using a room-based.
+[73:09.927-73:11.677] DH 1211: Model of collaboration.
+[73:13.197-73:13.957] Speaker 19 (DH 1211): Okay.
+[73:14.107-73:15.837] Speaker 19 (DH 1211): So agents can divide.
+[73:15.842-73:20.502] Speaker 14 (DH 1211): the problem, solve different parts, and gather the results. So, you know.
+[73:20.502-73:25.602] Speaker 15 (DH 1211): You know, collaborative problem solving, there are some initial problems, you can have devices.
+[73:25.607-73:28.777] Speaker 20 (DH 1211): And can solve each part, and can merge the results.
+[73:29.227-73:34.637] Speaker 20 (DH 1211): For an LM agent, its behavior depends on its context, including messages.
+[73:34.747-73:41.027] Speaker 20 (DH 1211): observations in memory. Its actions then change what other agents see,
+[73:42.327-73:51.636] Speaker 20 (DH 1211): So, we see collaboration as a spreading process, so actions and messages update other agents' contacts, triggering chains of responses across the team.
+[73:53.487-74:07.496] Speaker 20 (DH 1211): So, one message can trigger a response, which triggers further messages or actions. We ask how these local chains affect the quality of the final answer, and the time needed to produce it. So, what can go wrong among,
+[74:07.697-74:09.707] Speaker 20 (DH 1211): A set of collaborative agents.
+[74:11.417-74:30.356] Speaker 20 (DH 1211): So here are a few prior work. So first, on LM agent behavior, React describes individual agent behavior as two intertwined loops of reasoning and action. This is only single agent, and we ask what is the collective behavior of multiple LM agents.
+[74:30.767-74:39.687] Speaker 20 (DH 1211): Previously, academic models connect local interactions to collective spreading. We want to ask.
+[74:39.857-74:45.797] Speaker 20 (DH 1211): In the network of agents, does more communication between agents help the team or harm it?
+[74:47.597-75:02.866] Speaker 20 (DH 1211): For LM agents, private work models LM-agent collaboration as a dynamic network, and defines a failure taxonomy based on network topology, and we, we ask, how can we analyze local behavior and test outcomes at scale?
+[75:04.817-75:18.566] Speaker 20 (DH 1211): So here's our approach. So, running an LM… running an LM agent, is expensive, especially at scale, so we use the rule-based simulators to simulate LM agents' behavior.
+[75:18.927-75:34.596] Speaker 20 (DH 1211): We simulate each agent's individual behavior, and then examine their classic behavior on problem solving. The default task has 300,000 items and 100 agents, so each able to process up to 100 items per action.
+[75:35.537-75:50.686] Speaker 20 (DH 1211): The base behavior is as follows. Oversight path, there are four actions, split, process, hold, and merge. An agent can, use these actions. And further, we also allow agents to
+[75:50.847-75:55.677] Speaker 20 (DH 1211): to use additional actions to communicate with each other.
+[75:55.927-76:07.276] Speaker 20 (DH 1211): So the baseline behaviors is when the task is over, agent's capability, the agent splits it into two to four parts and sends each part to another agent.
+[76:07.287-76:17.707] Speaker 20 (DH 1211): If it's… it's a task that's within Agent Capability and it's not processed yet, it, processes the task and sends the result to one.
+[76:17.757-76:22.447] Speaker 20 (DH 1211): Agents that it interacts… that it interacted previously.
+[76:22.847-76:32.287] Speaker 20 (DH 1211): So when it receives a result, it can either hold it or merge it. It has a half chance to hold it, and half chance to merge it.
+[76:32.647-76:36.757] Speaker 20 (DH 1211): So this is our simplified, agent behavior.
+[76:37.377-76:44.426] Speaker 20 (DH 1211): So here's one based on run. So Agent First Split, and prop, so we can see, there are different
+[76:44.467-76:57.447] Speaker 20 (DH 1211): actions, and here shows the distributions of actions over time. Agent-first splits and process work and exchange and birth results. Eventually, every time is… every item is processed.
+[76:57.507-77:02.476] Speaker 20 (DH 1211): However, the best result covers only 9% of the task.
+[77:02.647-77:22.216] Speaker 20 (DH 1211): So, this is because, local private information could stall collective behavior and affect task performance, so when there are messages leaving agents' memories and there are no further triggerings, the agents do not merge the rest of the results into, to solve the whole problem.
+[77:23.857-77:27.297] Speaker 20 (DH 1211): So we, based on the previous,
+[77:27.877-77:43.626] Speaker 20 (DH 1211): Behavior model, we added 3 more behaviors. They are release, communication, and redundancy. So, for release, we just, ask them, so if there are 10 idle tits, we ask the agent to merge the results.
+[77:43.627-77:51.327] Speaker 20 (DH 1211): queued and send them to a random partner. So in this way, there's, there's nothing,
+[77:51.477-78:06.056] Speaker 20 (DH 1211): will left locally, privately, to the agent. And for communication, an agent that starts, to hold a result, when an agent starts to hold a result, it tells K partners, and those partners send their results to this agent.
+[78:06.227-78:14.576] Speaker 20 (DH 1211): And for redundancy, an agent has a probability Q to send a task to two agents instead of one.
+[78:16.527-78:28.786] Speaker 20 (DH 1211): So here's the first result, so the release mechanism. So, without the release, we can see the black line is the baseline. The, the,
+[78:29.297-78:32.687] Speaker 20 (DH 1211): The system left them with 135 unresolved tasks.
+[78:32.787-78:41.586] Speaker 20 (DH 1211): But with release, the system eventually, resolves all the tasks, and there's no longer tasks left in the system.
+[78:42.857-78:46.577] Speaker 20 (DH 1211): So, release rule lets the team finish the task instead of stalling it.
+[78:47.087-78:52.257] Speaker 20 (DH 1211): Here's the second result. So, P…
+[78:52.367-79:08.597] Speaker 20 (DH 1211): We can see that the number of agents increases on the x-axis, and for the same amount of workload, a team of 32 agents work the best. So, a larger team does not necessarily solve the same task faster.
+[79:09.737-79:26.336] Speaker 20 (DH 1211): The redundancy trade-off, so when we allow agents to have a chance to send same task to two agents, when… when there are a 10% chance of sending a task to multiple agents, to two agents,
+[79:26.377-79:36.006] Speaker 20 (DH 1211): The… it helps with task completion, and if there are less redundant tasks in the systems, it can take longer
+[79:36.117-79:38.447] Speaker 20 (DH 1211): Time for the system
+[79:38.747-79:52.546] Speaker 20 (DH 1211): more unresolved tasks in the system, and if there are more redundant tasks, this can also harm your performance. And of course, there's a trade-off. More redundant tasks means more communications, overhead in the system.
+[79:53.287-79:57.657] Speaker 20 (DH 1211): So, small redundancies, these are problem solving, but the cost,
+[79:57.907-80:01.296] Speaker 20 (DH 1211): But more messages can slow down the system.
+[80:01.797-80:19.036] Speaker 20 (DH 1211): So communicators effect, so when, so the blue line is the release mechanism, and when agents communicate with 3 agents, it speeds up the process. And when agents communicate to 10 agents, it slows down the process.
+[80:19.057-80:28.606] Speaker 20 (DH 1211): So there, there's a… more communication do not necessarily help collaborative problem solving, but communication can help, problem solving.
+[80:30.187-80:43.577] Speaker 20 (DH 1211): So to conclude, release can let team finish the task instead of selling. A larger team site does not solve the same task faster. You know, redundancy can help. Larger redundancy can harm.
+[80:43.577-80:57.397] Speaker 20 (DH 1211): appropriate amount of communication can help with the collaborative problem solving. For future work, with, currently the problem underlying structure is quite simple, it's fully parallelizable, so we can try different underlying structures.
+[80:57.397-81:13.467] Speaker 20 (DH 1211): There can be… we can investigate more complex system behaviors, such as processing could take various times and could fail, agent could have different capabilities, and, how redundancy can… how much redundancy is needed to tolerate processing failures, for example.
+[81:13.577-81:27.446] Speaker 20 (DH 1211): And further, analytical insights can be derived. For example, what are some critical thresholds that really change system behavior? And finally, we can apply some insights to real LM multi-agent systems. That's all. Thank you so much.
